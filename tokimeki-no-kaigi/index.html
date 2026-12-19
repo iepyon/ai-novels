@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ときめきの懐疑</title>
+<meta name="description" content="1637年冬、オランダの書斎。暖炉から滑り出た片づけの本に従って、デカルトはすべてを捨てはじめる。方法的懐疑と「ときめき」片づけが出会う短編と、その解説。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ときめきの懐疑">
+<meta property="og:description" content="デカルトが「ときめくものだけ残せ」に従ったら——方法的懐疑と片づけ術が出会う短編と、その解説。">
+<meta property="og:url" content="https://iepyon.github.io/ai-novels/tokimeki-no-kaigi/">
+<meta property="og:site_name" content="ai-novels">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://iepyon.github.io/ai-novels/tokimeki-no-kaigi/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<style>
+  :root {
+    color-scheme: light dark;
+    --ember: #ff7a2f;
+    --flame: #ffb347;
+    --paper: #f4ead8;
+    --ink: #2a221c;
+    --light: #f1e6d2;
+    --black: #0b0908;
+    --mute: light-dark(#7a6c5c, #a3968a);
+    --rule: light-dark(#ddd0bb, #3a322b);
+    --page: light-dark(#f4ead8, #16120f);
+    --page-ink: light-dark(#2a221c, #ece2d0);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--page); color: var(--page-ink);
+    font: 500 17px/2 "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; }
+  a { color: var(--ember); }
+  p { margin: 0; }
+
+  /* ---- 表紙：暗闇の一点 ---- */
+  .hero { position: relative; background: var(--black); color: var(--light); padding: 1.5rem max(5vw, 1.25rem) 4rem; overflow: hidden; }
+  .hero::before { content: ""; position: absolute; right: 14%; top: 26%; width: 10px; height: 10px; border-radius: 50%;
+    background: var(--flame); box-shadow: 0 0 18px 6px rgba(255,122,47,.65), 0 0 90px 30px rgba(255,122,47,.18); }
+  .hero-in { position: relative; max-width: 40rem; margin: 0 auto; }
+  .back { font: 400 .85rem/1 "DotGothic16", monospace; letter-spacing: .05em; margin: 0 0 5rem; }
+  .back a { color: #bfb2a0; text-decoration: none; }
+  .back a:hover { color: var(--flame); }
+  .kicker { font: 400 .85rem/1.6 "DotGothic16", monospace; color: var(--flame); letter-spacing: .18em; margin: 0 0 1rem; }
+  h1 { font: 400 clamp(2.6rem, 11vw, 4.6rem)/1.1 "Dela Gothic One", sans-serif; margin: 0 0 1.4rem; letter-spacing: .02em; }
+  h1 .k { color: var(--ember); }
+  .lead { color: #cdbfac; font-weight: 700; margin: 0; }
+  nav.jump { margin-top: 2.2rem; display: flex; gap: .6rem; flex-wrap: wrap; }
+  nav.jump a { font: 400 .85rem/1 "DotGothic16", monospace; color: var(--light); text-decoration: none; border: 1px solid #3a322b; border-radius: 999px; padding: .7rem 1rem; }
+  nav.jump a:hover { border-color: var(--ember); color: var(--flame); }
+
+  /* ---- 本文：捨てるほど暗くなる ---- */
+  .blk { padding: 0 1.25rem; }
+  .blk .in { max-width: 34em; margin: 0 auto; padding: 3.2rem 0; }
+  .b1 { background: var(--paper); color: var(--ink); }
+  .b1 .in { padding-top: 4rem; }
+  .b2 { background: linear-gradient(var(--paper), #c9b79c); color: var(--ink); }
+  .b3 { background: linear-gradient(#6e5f50, #3a2f27); color: var(--light); }
+  .b4 { background: linear-gradient(#3a2f27, #17120f); color: var(--light); }
+  .b5 { background: linear-gradient(#17120f, var(--black)); color: #d9cdb9; }
+  .b6 { background: var(--black); color: #c8bba6; }
+  .b7 { background: var(--black); color: var(--light); }
+  .b8 { background: linear-gradient(var(--black) 0, #141725 45%, #2c3550 85%, #6b6a78 100%); color: var(--light); }
+  .b8 .in { padding-bottom: 5rem; }
+  .gap { height: 1.6em; }
+  p.beat { margin: .9em 0; font-weight: 700; }
+  .b6 p.beat { color: var(--flame); }
+  .ember { width: 14px; height: 14px; border-radius: 50%; margin: 3.5rem auto 1.4rem; background: var(--flame);
+    box-shadow: 0 0 22px 8px rgba(255,122,47,.7), 0 0 120px 40px rgba(255,122,47,.2); }
+  @media (prefers-reduced-motion: no-preference) {
+    .ember { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 50% { box-shadow: 0 0 30px 12px rgba(255,122,47,.85), 0 0 150px 54px rgba(255,122,47,.26); } }
+  }
+  p.tokimeku { text-align: center; margin: 0 0 1.2rem; font: 400 clamp(2.2rem, 10vw, 3.2rem)/1.3 "Dela Gothic One", sans-serif; color: var(--flame); letter-spacing: .2em; }
+  p.cogito { text-align: center; margin: 1.6rem 0 2.2rem; font: 400 1.15rem/1.6 "DotGothic16", monospace; color: var(--light); letter-spacing: .08em; }
+  .b8 p:last-child { margin-top: 1.2em; }
+  figure.illust { margin: -1rem -1.25rem 2.6rem; }
+  figure.illust img { display: block; width: 100%; height: auto; }
+  @media (min-width: 40em) { figure.illust { margin: -1rem -3rem 2.8rem; } figure.illust img { border-radius: 14px; } }
+
+  /* ---- 解説 ---- */
+  section.commentary { padding: 4.5rem 1.25rem 4rem; }
+  section.commentary .in { max-width: 36em; margin: 0 auto; }
+  .label { font: 400 .85rem/1.6 "DotGothic16", monospace; color: var(--ember); letter-spacing: .15em; margin: 0 0 .6rem; }
+  h2 { font: 400 clamp(1.8rem, 7vw, 2.4rem)/1.3 "Dela Gothic One", sans-serif; margin: 0 0 1rem; }
+  .src { font-size: .85rem; color: var(--mute); margin: 0 0 2.4rem; line-height: 1.8; }
+  section.commentary p { margin: 0 0 1.2em; }
+  p.thesis { font-weight: 700; font-size: 1.08rem; line-height: 1.9; padding: 1.2rem 1.3rem; border: 3px solid var(--page-ink); border-radius: 14px; box-shadow: 6px 6px 0 var(--ember); margin-bottom: 2.2rem !important; }
+  section.commentary h3 { display: flex; gap: .8rem; align-items: baseline; font-size: 1.15rem; line-height: 1.6; margin: 2.6rem 0 1rem; }
+  section.commentary h3 .n { font: 400 1.9rem/1 "Dela Gothic One", sans-serif; color: var(--ember); flex: none; }
+  section.commentary strong { background: linear-gradient(transparent 62%, light-dark(rgba(255,179,71,.5), rgba(255,122,47,.3)) 62%); }
+  ul.points { list-style: none; padding: 0; margin: 0 0 1.4em; display: grid; gap: .8rem; }
+  ul.points li { background: light-dark(#fbf5ea, #201a15); border-left: 4px solid var(--ember); border-radius: 0 10px 10px 0; padding: .9rem 1.1rem; line-height: 1.85; }
+  ul.points .term { display: block; font-weight: 700; margin-bottom: .2rem; }
+
+  footer.credit { background: var(--black); color: #b3a796; padding: 2.5rem max(5vw, 1.25rem); font: 400 .82rem/1.9 "DotGothic16", monospace; }
+  footer.credit > div { max-width: 40rem; margin: 0 auto; }
+  footer.credit p { margin: .4em 0; }
+  footer.credit a { color: var(--flame); }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <p class="back"><a href="../">← 作品一覧へ</a></p>
+    <p class="kicker">1637 / HOLLAND / WINTER</p>
+    <h1><span class="k">ときめき</span>の<br>懐疑</h1>
+    <p class="lead">デカルトが「ときめくものだけ残せ」に従ったら。</p>
+    <nav class="jump" aria-label="ページ内リンク">
+      <a href="#story">本編を読む</a>
+      <a href="#commentary">解説を読む</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article id="story" aria-label="本編">
+<div class="blk b1"><div class="in">
+<figure class="illust"><img src="img/study.svg" alt="1637年冬、オランダの書斎。暖炉の炎から小さな本が滑り出し、床には本の山が丘陵のように連なる" width="800" height="450"></figure>
+<p>1637年、冬。オランダの書斎。</p>
+<p>暖炉がはぜた拍子に、炎の中から小さな本が滑り出た。焦げてもいない。羅典語の対訳で「人生がときめく片づけの魔法」。</p>
+<p>デカルトは拾い上げた。指示に従った。</p>
+</div></div>
+<div class="blk b2"><div class="in">
+<p>まず本を山にした。書斎のすべてを床に下ろすと丘陵地帯になった。</p>
+<p>アリストテレス『自然学』。手に取る。ときめかない。捨てた。</p>
+<p>トマス・アクィナス『神学大全』。権威が語っているだけだ。捨てた。</p>
+<p>錬金術の写本、三部。捨てた。天文学の論文。捨てた。スコラ哲学の註釈書。捨てた。捨てた。捨てた。</p>
+<p>気持ちがよかった。手が止まらなくなった。</p>
+<p>エウクレイデス『原論』。一瞬迷った。だが——捨てた。</p>
+<p>自分の手稿。光学、幾何学、気象学。捨てた。</p>
+<p>メルセンヌ神父の手紙の束。友情が胸を突いた。しかし捨てた。</p>
+<p>棚が空になった。床が見えた。月光が差し込んだ。</p>
+<p class="beat">まだ足りない。</p>
+</div></div>
+<div class="blk b3"><div class="in">
+<p>手が本から離れて、別のものへ伸びた。</p>
+<p>光学実験の器具。捨てた。ペン。インク壺。捨てた。軍隊時代の外套。パリの絹の上着。捨てた。寝台。椅子。机。捨てた。</p>
+<p class="beat">書斎が空になった。</p>
+<p class="beat">まだ足りない。</p>
+</div></div>
+<div class="blk b4"><div class="in">
+<p>壁を捨てた。窓を捨てた。オランダの冬景色を捨てた。運河を、薄氷を、水平線を捨てた。</p>
+<p class="beat">世界を捨てた。</p>
+<p>暗闇の中に自分の身体だけが残っている。</p>
+<p>両手を見た。この手は本物か？　夢の中でも手はある。目覚めれば消える。</p>
+<p class="beat">身体を捨てた。</p>
+</div></div>
+<div class="blk b5"><div class="in">
+<p>暗闇の中に、思考だけが残っている。</p>
+<p>数学。二足す三は五。だが悪霊が推論を歪めていたら？</p>
+<p>数学を捨てた。</p>
+<p>神。捨てた。</p>
+<p>時間。捨てた。</p>
+<p>記憶。捨てた。</p>
+</div></div>
+<div class="blk b6"><div class="in">
+<p class="beat">何もない。</p>
+<p>本当に何もない。あの本は「ときめくものだけ残せ」と言った。何ひとつ残らなかったではないか。底が抜けた暗闘に、ただ——</p>
+<p class="beat">——待て。</p>
+<p>この「何もない」を認識しているのは、誰だ？</p>
+<p>手探りした。指先に何か触れた。小さくて、温かくて、脈を打っている。</p>
+<p>「今、疑っている私がいる」</p>
+<p>これだけは捨てられない。捨てようとしても捨てられない。疑うには疑う者が要る。すべてが幻でも、騙されている私は存在しなければ騙されることすらできない。</p>
+<p>両手で包んだ。胸に掲げた。</p>
+<p>——ときめくか？</p>
+<p>全身が震えた。世界も身体も言葉も捨てた果ての、最後の一点。消せない火。</p>
+<div class="ember" aria-hidden="true"></div>
+<p class="tokimeku">ときめく。</p>
+<p class="cogito">「Cogito, ergo sum.」</p>
+<p>暗闇の中に、小さな光がともった。</p>
+</div></div>
+<div class="blk b7"><div class="in">
+<p>デカルトはその光を見つめた。</p>
+<p>たった一点。だが確実な一点。ここから先は、もう捨てる旅ではない。</p>
+<p>この火を手がかりに、今度は取り戻しにいくのだ。</p>
+<p>捨てた数学を。捨てた世界を。捨てた神を。今度は根拠なく積み上げるのではなく、この一点から、一歩ずつ証明して。</p>
+<p>——だが、まず神だ。</p>
+<p>不完全な私の中に「完全なるもの」の観念がある。不完全なものが自力で完全の観念を生むことはできない。ならば、完全なる存在が——神が——この観念を私に刻んだはずだ。そして完全なる神は欺かない。ゆえに私の理性は信頼できる。ゆえに世界は——</p>
+<p>デカルトは笑った。壮大すぎる。途方もない道のりだ。穴だらけかもしれない。後世の哲学者に散々叩かれるかもしれない。</p>
+<p>だが、手の中の火は消えない。出発点はある。</p>
+<p>彼はあの東洋の本を拾い上げた。もう暖炉に返してやってもいい。用は済んだ。いや——ひとつだけ、書き足させてもらおう。</p>
+<p>最後のページの余白に、デカルトはペンを走らせた。</p>
+<p>「片づけは終わった。ここから先は、建築だ」</p>
+<p>外はまだ暗い。だが東の空が、ほんの少し白んでいた。</p>
+</div></div>
+<div class="blk b8"><div class="in">
+<p>——ルネ・デカルトの戦いは、これからだ。</p>
+<p>〈第一部「懐疑篇」完。第二部「神の存在証明篇」鋭意執筆中！〉</p>
+<div class="gap"></div>
+<p>——Fin.</p>
+</div></div>
+
+</article>
+
+<section id="commentary" class="commentary">
+  <div class="in">
+    <p class="label">COMMENTARY</p>
+    <h2>解説</h2>
+    <p class="src">本編をGoogleのGeminiに読ませて書いてもらった解説です。読みやすく組み直したほかは、原文のまま載せています。</p>
+<p class="thesis">『ときめきの懐疑』の核心的なテーマは、デカルトの「方法的懐疑」と近藤麻理恵氏の「こんまりメソッド（ときめき片づけ）」という、一見まったく異なる2つの思考法が持つ「不要なものをすべて削ぎ落とし、絶対に揺るがない本質だけを残す」という構造的な共通点にあります。</p>
+<p>物語の設定や登場する書物から読み解ける哲学的な背景は、以下の3つのポイントに整理できます。</p>
+<h3><span class="n">1</span>「方法的懐疑」と「ときめき判定」の構造的な一致</h3>
+<p>デカルトが『方法序説』（1637年刊行）などで提唱した<strong>方法的懐疑</strong>とは、少しでも疑わしい知識や先入観をすべて「偽（いらないもの）」として一度排除し、疑いようのない確実な真理だけを見つけ出す思考のプロセスです。</p>
+<ul class="points"><li><span class="term">デカルトの手法</span>感覚による認識や過去の権威をすべて疑って捨て去った結果、最後に「疑っている自分自身の存在（我思う、ゆえに我あり）」という確実な土台にたどり着きます。</li><li><span class="term">こんまりメソッドの手法</span>すべてのモノを一度床に出して手に取り、「ときめくか、ときめかないか」という直感的な基準で選別し、残すべき大切なものだけを残します。</li></ul>
+<p>本作は、デカルトの「理性による厳格な選別」を、現代の片づけ術における「感性（ときめき）による選別」に置き換えることで、両者が<strong>「思考や空間のノイズを徹底的にリセットする作業」</strong>として同じ構造を持っていることをユーモラスに描いています。</p>
+<h3><span class="n">2</span>手放される蔵書が象徴する「中世スコラ学からの決別」</h3>
+<p>作中でデカルトが「ときめかない」として手放していく本は、単なる古い本ではなく、当時のヨーロッパの知的世界を支配していた伝統的な学問の象徴です。</p>
+<ul class="points"><li><span class="term">アリストテレスの『自然学』やトマス・アクィナスの『神学大全』</span>これらは当時絶対視されていた中世スコラ哲学や神学の権威です。デカルトはこれらを「過去の遺物」として手放すことで、権威に頼らず自分の理性だけで考える近代哲学の出発点を表現しています。</li><li><span class="term">錬金術の写本</span>曖昧で非科学的な神秘主義からの脱却を象徴しており、明晰で判明な真理（合理主義）へと向かうデカルトの姿勢と重なります。</li></ul>
+<h3><span class="n">3</span>舞台設定「1637年冬のオランダ」の意味</h3>
+<p>物語の舞台である1637年は、デカルトが近代哲学の出発点となる記念碑的著作<strong>『方法序説』をオランダ（ライデン）で出版した年</strong>です。</p>
+<ul class="points"><li><span class="term">思考の転換点</span>歴史上、デカルトが古い学問の体系を捨てて新しい哲学を世に問うたまさにそのタイミングに、「部屋の片づけ（思考の整理）」というイベントを重ね合わせています。</li><li><span class="term">感性と理性の逆転</span>徹底した合理主義者として知られるデカルトが、「ときめき」というきわめて主観的・感情的な基準で真理（残すもの）を選び取っていくギャップに、本作ならではの風刺と面白さがあります。</li></ul>
+  </div>
+</section>
+</main>
+
+<footer class="credit"><div>
+  <p>本編はAIとの対話で生成し、人が編集したものです。解説はGeminiが生成した文章です。</p>
+  <p>本文は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）</a> で公開しています。</p>
+  <p>初出：<a href="https://note.com/iepyon/n/n71a04e9c3968">note「『ときめきの懐疑』」</a>／<a href="https://note.com/iepyon/n/ne39e2928b1fa">note「ときめきの懐疑をgeminiに解説してもらった。」</a></p>
+  <p><a href="../">← 作品一覧へ戻る</a></p>
+</div></footer>
+</body>
+</html>
