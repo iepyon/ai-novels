@@ -9,7 +9,7 @@ AI（Claude）との対話で生成し、人が編集した小説の置き場で
 | タイトル | 概要 | 読む |
 | --- | --- | --- |
 | ドン・キホーテ・デ・ラ・プロンプタ | AIの出力に天啓を見た定年退職エンジニアが、AI従士サンチョと「点と点を繋ぎすぎる」冒険に出る。全八章。 | [ページを開く](https://iepyon.github.io/ai-novels/don-quixote-de-la-prompta/) |
-| ときめきの懐疑 | 1637年冬、片づけの本に従ってデカルトがすべてを捨てはじめる短編。Geminiによる解説つき。初出は [note](https://note.com/iepyon/n/n71a04e9c3968)。 | [ページを開く](https://iepyon.github.io/ai-novels/tokimeki-no-kaigi/) |
+| ときめきの懐疑 | 1637年冬、片づけの本に従ってデカルトがすべてを捨てはじめる短編。史実を確かめた解説つき。初出は [note](https://note.com/iepyon/n/n71a04e9c3968)。 | [ページを開く](https://iepyon.github.io/ai-novels/tokimeki-no-kaigi/) |
 
 ## 構成
 
@@ -34,7 +34,7 @@ ai-novels/
 
 - 本文はAIとの対話で生成し、人が構成・推敲・編集しました。
 - 差し絵はSVGで描いたオリジナルです。
-- 「ときめきの懐疑」の解説は、Google Gemini が生成した文章を原文のまま載せています。
+- 「ときめきの懐疑」の解説は、Google Gemini が生成した文章をもとに、Claude が事実を確認して書き直したものです。
 - 登場する人物・団体・製品はすべて架空です。
 
 ## ライセンス
