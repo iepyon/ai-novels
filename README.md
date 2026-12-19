@@ -35,7 +35,8 @@ ai-novels/
     └── img/*.svg                   差し絵（3枚）
 └── omakase-kudasai/
     ├── index.html                  本編と解説
-    └── og.png
+    ├── og.png
+    └── img/ai-1.svg … ai-5.svg     AIアシスタントの差し絵（5枚）
 ```
 
 新しい作品は、フォルダを1つ足して `index.html` を置き、トップの `index.html` と この README の一覧に1行足せば公開できます。
