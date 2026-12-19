@@ -25,7 +25,7 @@ ai-novels/
 └── tokimeki-no-kaigi/
     ├── index.html                  本編と解説
     ├── og.png
-    └── img/study.svg               差し絵
+    └── img/*.svg                   差し絵（7枚）
 ```
 
 新しい作品は、フォルダを1つ足して `index.html` を置き、トップの `index.html` と この README の一覧に1行足せば公開できます。

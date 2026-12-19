@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="夜明け前の窓辺。東の空が白みはじめ、机の上の本の余白に一行が書き込まれている。そばに小さな火">
+<title>夜明け前の窓辺。東の空が白みはじめ、机の上の本の余白に一行が書き込まれている。そばに小さな火</title>
+<defs><radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff9a3c" stop-opacity=".6"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141725"/><stop offset=".6" stop-color="#2c3550"/><stop offset="1" stop-color="#c9b9a8"/></linearGradient></defs>
+<rect width="800" height="450" fill="#141725"/>
+
+<defs></defs>
+<rect x="430" y="40" width="300" height="250" fill="url(#sky)"/>
+<g stroke="#20242e" stroke-width="10" fill="none"><rect x="430" y="40" width="300" height="250"/><line x1="580" y1="40" x2="580" y2="290"/><line x1="430" y1="165" x2="730" y2="165"/></g>
+<rect x="430" y="268" width="300" height="22" fill="#20242e" opacity=".6"/>
+<rect x="0" y="320" width="800" height="130" fill="#20242e"/>
+<rect x="0" y="312" width="800" height="12" fill="#2c3550"/>
+<g transform="rotate(-4 260 300)">
+ <path d="M140,300 Q200,286 260,300 L260,360 Q200,346 140,360 Z" fill="#f4ead8"/>
+ <path d="M260,300 Q320,286 380,300 L380,360 Q320,346 260,360 Z" fill="#ece0c8"/>
+ <line x1="260" y1="300" x2="260" y2="360" stroke="#c9b79c" stroke-width="2"/>
+ <path d="M280,326 q10,-8 20,0 t20,0 t20,0 t16,0" stroke="#2a221c" stroke-width="2.5" fill="none"/>
+ <path d="M280,342 q10,-8 20,0 t20,0 t14,0" stroke="#2a221c" stroke-width="2.5" fill="none"/>
+</g>
+<line x1="380" y1="330" x2="470" y2="250" stroke="#f4ead8" stroke-width="4" stroke-linecap="round"/>
+<path d="M470,250 Q500,210 520,190 Q500,240 476,256 Z" fill="#f4ead8" opacity=".85"/>
+<circle cx="110" cy="300" r="60" fill="url(#g)"/>
+<circle cx="110" cy="300" r="7" fill="#ffb347"/>
+
+</svg>

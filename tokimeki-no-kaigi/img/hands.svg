@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="両手に包んだ小さな火。そこから点線が伸び、本、三角形、地球、家へと、捨てたものを取り戻しにいく">
+<title>両手に包んだ小さな火。そこから点線が伸び、本、三角形、地球、家へと、捨てたものを取り戻しにいく</title>
+<defs><radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff9a3c" stop-opacity=".6"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="450" fill="#0b0908"/>
+
+<circle cx="400" cy="262" r="170" fill="url(#g)"/>
+<line x1="400" y1="262" x2="120" y2="110" stroke="#ffb347" stroke-width="1.5" stroke-dasharray="2 8" opacity=".45"/><g transform="translate(120 110)" fill="none" stroke="#ffb347" stroke-width="2.5" opacity=".55"><rect x="-22" y="-28" width="44" height="56" rx="3"/><line x1="-14" y1="-12" x2="14" y2="-12"/><line x1="-14" y1="0" x2="10" y2="0"/></g><line x1="400" y1="262" x2="680" y2="100" stroke="#ffb347" stroke-width="1.5" stroke-dasharray="2 8" opacity=".45"/><g transform="translate(680 100)" fill="none" stroke="#ffb347" stroke-width="2.5" opacity=".55"><path d="M0,-30 L30,24 L-30,24 Z"/></g><line x1="400" y1="262" x2="700" y2="330" stroke="#ffb347" stroke-width="1.5" stroke-dasharray="2 8" opacity=".45"/><g transform="translate(700 330)" fill="none" stroke="#ffb347" stroke-width="2.5" opacity=".55"><circle r="30"/><ellipse rx="30" ry="11"/><line x1="0" y1="-30" x2="0" y2="30"/></g><line x1="400" y1="262" x2="100" y2="330" stroke="#ffb347" stroke-width="1.5" stroke-dasharray="2 8" opacity=".45"/><g transform="translate(100 330)" fill="none" stroke="#ffb347" stroke-width="2.5" opacity=".55"><path d="M-30,26 L-30,-6 L0,-30 L30,-6 L30,26 Z"/><rect x="-8" y="4" width="16" height="22"/></g>
+<path d="M290,280 Q292,370 400,380 Q508,370 510,280 Q480,318 400,320 Q320,318 290,280 Z" fill="#6b4a35"/>
+<path d="M290,280 Q320,318 400,320 Q480,318 510,280" fill="none" stroke="#ffb347" stroke-width="3" opacity=".8"/>
+<g stroke="#4a3122" stroke-width="3" stroke-linecap="round"><line x1="330" y1="340" x2="338" y2="362"/><line x1="360" y1="346" x2="364" y2="372"/><line x1="440" y1="346" x2="436" y2="372"/><line x1="470" y1="340" x2="462" y2="362"/></g>
+<circle cx="400" cy="294" r="13" fill="#ffb347"/>
+<circle cx="400" cy="294" r="6" fill="#fff3d6"/>
+
+</svg>
