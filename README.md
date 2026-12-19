@@ -17,6 +17,7 @@ AIとの対話で生成し、人が編集した小説の置き場です。
 | ドン・キホーテ・デ・ラ・プロンプタ | AIの出力に天啓を見た定年退職エンジニアが、AI従士サンチョと「点と点を繋ぎすぎる」冒険に出る。全八章。 | [ページを開く](https://iepyon.github.io/ai-novels/don-quixote-de-la-prompta/) |
 | ときめきの懐疑 | 1637年冬、片づけの本に従ってデカルトがすべてを捨てはじめる短編。史実を確かめた解説つき。初出は [note](https://note.com/iepyon/n/n71a04e9c3968)。 | [ページを開く](https://iepyon.github.io/ai-novels/tokimeki-no-kaigi/) |
 | おまかせください | 決断に疲れたエヌ氏がAIに人生を委ね、八年かけてすべてを最適化されていくSF短編。作者のポッドキャスト「Silicon Biotope」番外編1で発表したショートショートを描き直したもの。この話の不気味さとAIエージェント躍進の背景を読み解く解説つき。初出は [Spotify](https://open.spotify.com/episode/6urOSkwXJilWV7E0CKZFs3)。 | [ページを開く](https://iepyon.github.io/ai-novels/omakase-kudasai/) |
+| カンバンが帰ってくる日 | AIの時代に肩書きを失いかけたスクラムマスターが、いなくなった猫のカンバンが帰ってくるまでの半年を過ごす。全十章。動く挿絵つき。初出は [note](https://note.com/iepyon/n/ncf130ebd268a)。 | [ページを開く](https://iepyon.github.io/ai-novels/kanban-ga-kaettekuru-hi/) |
 
 ## 構成
 
@@ -37,6 +38,10 @@ ai-novels/
     ├── index.html                  本編と解説
     ├── og.png
     └── img/ai-1.svg … ai-5.svg     AIアシスタントの差し絵（5枚）
+└── kanban-ga-kaettekuru-hi/
+    ├── index.html                  本編
+    ├── og.png
+    └── img/*.svg                   動く挿絵（8枚）
 ```
 
 新しい作品は、フォルダを1つ足して `index.html` を置き、トップの `index.html` と この README の一覧に1行足せば公開できます。
