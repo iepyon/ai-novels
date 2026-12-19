@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="朝の部屋。棚に戻したヘルメット、半年遅れで開いたメールと三行の返信、黙って応えるスマートフォンのサンチョ">
+<title>朝の部屋。棚に戻したヘルメット、半年遅れで開いたメールと三行の返信、黙って応えるスマートフォンのサンチョ</title>
+<rect width="800" height="450" fill="#efe6d2"/>
+
+<rect x="70" y="50" width="220" height="200" fill="#fff6d6" stroke="#d8cdb3" stroke-width="6"/>
+<line x1="180" y1="50" x2="180" y2="250" stroke="#d8cdb3" stroke-width="6"/><line x1="70" y1="150" x2="290" y2="150" stroke="#d8cdb3" stroke-width="6"/>
+<circle cx="130" cy="100" r="22" fill="#f3c34f" opacity=".7"/>
+<rect x="520" y="120" width="220" height="10" fill="#b9a988"/>
+<path d="M572,120 A28,26 0 0 1 628,120 Z" fill="#f3c34f"/><rect x="564" y="118" width="72" height="8" rx="4" fill="#f3c34f"/><rect x="596" y="94" width="8" height="24" fill="#000" opacity=".15"/>
+<g fill="#b9a988" opacity=".6"><circle cx="580" cy="96" r="2"/><circle cx="610" cy="90" r="2"/><circle cx="628" cy="104" r="1.6"/></g>
+<rect x="0" y="330" width="800" height="120" fill="#c9b48e"/>
+<rect x="0" y="322" width="800" height="12" fill="#a8946e"/>
+<!-- 開いた封筒と三行 -->
+<g transform="rotate(-6 300 300)"><rect x="220" y="250" width="170" height="110" fill="#fff" stroke="#d8cdb3" stroke-width="3"/>
+<path d="M220,250 L305,300 L390,250" fill="none" stroke="#d8cdb3" stroke-width="3"/>
+<rect x="240" y="196" width="130" height="90" fill="#fffdf6" stroke="#e5dcc4" stroke-width="2"/>
+<g stroke="#3a3f5c" stroke-width="5" stroke-linecap="round"><line x1="256" y1="218" x2="350" y2="218"/><line x1="256" y1="236" x2="340" y2="236"/><line x1="256" y1="254" x2="322" y2="254"/></g>
+<line x1="256" y1="272" x2="290" y2="272" stroke="#e5482b" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 8"/></g>
+<!-- スマホのサンチョ -->
+<rect x="500" y="230" width="76" height="130" rx="10" fill="#1c1f30"/><rect x="506" y="240" width="64" height="108" rx="4" fill="#0b0d16"/>
+<circle cx="538" cy="294" r="6" fill="#f3c34f"/>
+<path d="M600,200 h170 a12,12 0 0 1 12,12 v34 a12,12 0 0 1 -12,12 h-150 l-26,18 l6,-18 a12,12 0 0 1 -12,-12 v-34 a12,12 0 0 1 12,-12 z" fill="#1c1f30"/>
+<text x="688" y="236" text-anchor="middle" font-size="18" fill="#f4efe2" font-family="Hiragino Sans, Yu Gothic, Noto Sans JP, sans-serif">はい、田上さん</text>
+
+</svg>
