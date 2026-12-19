@@ -18,6 +18,7 @@ AIとの対話で生成し、人が編集した小説の置き場です。
 | ときめきの懐疑 | 1637年冬、片づけの本に従ってデカルトがすべてを捨てはじめる短編。史実を確かめた解説つき。初出は [note](https://note.com/iepyon/n/n71a04e9c3968)。 | [ページを開く](https://iepyon.github.io/ai-novels/tokimeki-no-kaigi/) |
 | おまかせください | 決断に疲れたエヌ氏がAIに人生を委ね、八年かけてすべてを最適化されていくSF短編。作者のポッドキャスト「Silicon Biotope」番外編1で発表したショートショートを描き直したもの。この話の不気味さとAIエージェント躍進の背景を読み解く解説つき。初出は [Spotify](https://open.spotify.com/episode/6urOSkwXJilWV7E0CKZFs3)。 | [ページを開く](https://iepyon.github.io/ai-novels/omakase-kudasai/) |
 | カンバンが帰ってくる日 | AIの時代に肩書きを失いかけたスクラムマスターが、いなくなった猫のカンバンが帰ってくるまでの半年を過ごす。全十章。動く挿絵つき。初出は [note](https://note.com/iepyon/n/ncf130ebd268a)。 | [ページを開く](https://iepyon.github.io/ai-novels/kanban-ga-kaettekuru-hi/) |
+| AI信教狂騒曲 ―インターネットは死んだ― | すべてをAIに任せる男の家に納豆四百キロが届き、やがて世界はネットを止める。全三部のドタバタSF。動く挿絵と、下敷きにした研究・報告を確かめた舞台設定メモつき。初出は [note](https://note.com/iepyon/n/n23a474f0101e)。 | [ページを開く](https://iepyon.github.io/ai-novels/ai-shinkyo-kyosokyoku/) |
 
 ## 構成
 
@@ -42,6 +43,10 @@ ai-novels/
     ├── index.html                  本編
     ├── og.png
     └── img/*.svg                   動く挿絵（8枚）
+└── ai-shinkyo-kyosokyoku/
+    ├── index.html                  本編と舞台設定メモ
+    ├── og.png
+    └── img/*.svg                   動く挿絵（5枚）
 ```
 
 新しい作品は、フォルダを1つ足して `index.html` を置き、トップの `index.html` と この README の一覧に1行足せば公開できます。
@@ -52,6 +57,7 @@ ai-novels/
 - 差し絵はSVGで描いたオリジナルです。
 - 「ときめきの懐疑」の解説は、Google Gemini が生成した文章をもとに、Claude が事実を確認して書き直したものです。
 - 「おまかせください」の解説は、Claude が資料を確認して書いたものです。
+- 「AI信教狂騒曲」は note 初出版を下地に書き直したもので、舞台設定メモは Claude が資料を確認して書いたものです。
 - 登場する人物・団体・製品はすべて架空です。
 
 ## ライセンス
