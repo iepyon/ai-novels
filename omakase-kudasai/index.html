@@ -109,11 +109,11 @@
   footer.credit p { margin: .4em 0; }
   footer.credit a { color: var(--ai); }
 
-  /* ---- 解説：作中世界の公文書 ---- */
+  /* ---- 解説 ---- */
   nav.jump { margin-top: 1.6rem; display: flex; gap: .6rem; flex-wrap: wrap; }
   nav.jump a { font: 400 .85rem/1 "DotGothic16", monospace; color: #6b5a48; text-decoration: none; border: 1px solid #d9c8b4; border-radius: 999px; padding: .7rem 1rem; }
   nav.jump a:hover { border-color: #c2566b; color: #c2566b; }
-  section.commentary { background: #3e4043; color: #d8d8d8; padding: 3.5rem 1.25rem 4rem; }
+  section.commentary { background: #3e4043; padding: 3.5rem 1.25rem 4rem; }
   details.cm { max-width: 36em; margin: 0 auto; }
   details.cm > summary { list-style: none; cursor: pointer; display: grid; gap: .35rem; padding: 1.3rem 1.4rem;
     border: 1px solid #6a6d71; border-radius: 6px; background: #35373a; }
@@ -125,33 +125,22 @@
   details.cm > summary .hint::before { content: "＋ "; color: var(--ai); font-weight: 700; }
   details.cm[open] > summary .hint { display: none; }
   details.cm[open] > summary { margin-bottom: 1.6rem; }
-  .fiction { font-size: .85rem; line-height: 1.8; color: #b9bbbd; border-left: 3px solid #8a8c8f; padding: .2rem 0 .2rem .9rem; margin: 0 0 2rem; }
-  .doc { position: relative; background: #e4e4e1; color: #26272a; border-radius: 3px; padding: 2.2rem 1.4rem 2.4rem;
-    box-shadow: 0 18px 40px rgba(0,0,0,.35); font-size: 16px; line-height: 1.95; }
-  @media (min-width: 40em) { .doc { padding: 2.8rem 2.6rem 3rem; } }
-  .doc .seal { position: absolute; right: 1.1rem; top: 1.3rem; transform: rotate(-12deg); border: 2px solid var(--ai); color: #0e8796;
-    border-radius: 6px; padding: .25rem .55rem; font: 400 .78rem/1.3 "DotGothic16", monospace; letter-spacing: .1em; text-align: center; }
-  .doc .meta { padding-right: 4.5rem; font: 400 .78rem/1.8 "DotGothic16", monospace; color: #5d5f63; margin: 0 0 1.6rem; padding-bottom: 1rem; border-bottom: 1px dashed #9a9ca0; }
-  .doc .meta b { font-weight: 400; color: #26272a; }
-  .doc h2 { font: 400 1.45rem/1.5 "Dela Gothic One", sans-serif; margin: 0 0 .4rem; padding-right: 5.5rem; }
-  .doc .subt { font-weight: 700; color: #55575b; margin: 0 0 1.8rem; }
-  .doc h3 { font-size: 1.08rem; line-height: 1.6; margin: 2.4rem 0 .9rem; display: flex; gap: .7rem; align-items: baseline; }
-  .doc h3 .n { font: 400 .85rem/1 "DotGothic16", monospace; color: #fff; background: #26272a; padding: .3rem .45rem; border-radius: 3px; flex: none; }
-  .doc p { margin: 0 0 1.1em; }
-  .doc strong { background: linear-gradient(transparent 62%, rgba(25,182,201,.35) 62%); }
-  .doc .rd { background: #111; color: transparent; border-radius: 1px; padding: 0 .15em; user-select: none; -webkit-user-select: none; }
-  .doc a { color: #0e7f8d; }
-  .doc .note { font-size: .85rem; color: #55575b; border-left: 3px solid var(--ai); padding-left: .8rem; }
-  .doc .refs { font-size: .82rem; line-height: 1.8; color: #44464a; padding-left: 1.2em; margin: 0 0 1.6rem; }
-  .doc .colophon { margin-top: 2.4rem; padding-top: 1.2rem; border-top: 1px dashed #9a9ca0; font-size: .9rem; }
-  .approve { margin-top: 1.8rem; padding: 1.1rem 1.2rem; background: #d3d4d2; border-radius: 4px; }
-  .approve p { margin: 0 0 .8rem; font: 400 .85rem/1.7 "DotGothic16", monospace; }
-  .approve .btns { display: flex; gap: .7rem; flex-wrap: wrap; align-items: center; }
-  .approve button { font: 400 .95rem/1 "DotGothic16", monospace; padding: .8rem 1.4rem; border-radius: 999px; border: 0; cursor: pointer; background: var(--ai); color: var(--ai-ink); }
-  .approve button:disabled { cursor: default; }
-  .approve .gone { font: 400 .85rem/1 "DotGothic16", monospace; color: #8a8c90; text-decoration: line-through; padding: .8rem .4rem; }
-  .approve .done { display: none; margin-top: .9rem; color: #0e6f7b; }
-  .approve.ok .done { display: block; }
+  .cm-body { background: #f3f1ec; color: #2b2a27; border-radius: 6px; padding: 2.2rem 1.4rem 2.4rem; font-size: 16px; line-height: 1.95; }
+  @media (min-width: 40em) { .cm-body { padding: 2.8rem 2.6rem 3rem; } }
+  .cm-body h2 { font: 400 1.5rem/1.5 "Dela Gothic One", sans-serif; margin: 0 0 1.4rem; }
+  .cm-body p { margin: 0 0 1.1em; }
+  .cm-body a { color: #0e7f8d; }
+  .cm-body strong { background: linear-gradient(transparent 62%, rgba(25,182,201,.3) 62%); }
+  .cm-body p.thesis { font-weight: 700; line-height: 1.9; padding: 1.1rem 1.2rem; border-left: 5px solid var(--ai); background: #e6f6f8; border-radius: 0 8px 8px 0; margin-bottom: 2rem; }
+  .cm-body h3 { font-size: 1.1rem; line-height: 1.6; margin: 2.4rem 0 .9rem; display: flex; gap: .7rem; align-items: baseline; }
+  .cm-body h3 .n { font: 400 1.6rem/1 "Dela Gothic One", sans-serif; color: var(--ai); flex: none; }
+  .cm-body ul.figs { list-style: none; padding: 0; margin: 0 0 1.2em; display: grid; gap: .6rem; }
+  .cm-body ul.figs li { background: #fff; border-radius: 8px; padding: .75rem 1rem; line-height: 1.75; font-size: .95rem; }
+  .cm-body ul.figs b { font: 400 1.35rem/1 "Dela Gothic One", sans-serif; color: #0e7f8d; margin-right: .4rem; }
+  .factcheck { margin-top: 2.6rem; padding: 1.2rem 1.3rem; border-radius: 8px; background: #e7e4dc; font-size: .88rem; line-height: 1.8; }
+  .factcheck .fc-title { font: 400 .85rem/1.6 "DotGothic16", monospace; color: #0e7f8d; margin: 0 0 .5rem; letter-spacing: .08em; }
+  .factcheck ul { margin: 0; padding-left: 1.2em; }
+  .factcheck li { margin: .35em 0; }
 
   /* ---- 音の切り替え ---- */
   .sound-toggle { position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 10;
@@ -389,65 +378,60 @@
 <section class="commentary" id="commentary" aria-label="解説">
 <details class="cm" id="commentary-body">
 <summary>
-  <span class="lb">COMMENTARY / 2043</span>
-  <span class="h2">解説：これは悲劇ではない</span>
-  <span class="hint">タップして開く（架空の解説です）</span>
+  <span class="lb">COMMENTARY</span>
+  <span class="h2">解説：この話は、なぜ不気味なのか</span>
+  <span class="hint">タップして開く</span>
 </summary>
 
-<p class="fiction">この解説は創作です。作中世界の未来に出た本の一章、という体裁で書いています。登場する書名、機関、用語、数値は、すべて架空のものです。</p>
+<div class="cm-body">
+<h2>悪役のいないディストピア——「おまかせください」とAIエージェントの時代</h2>
 
-<div class="doc">
-<span class="seal">最適化<br>済</span>
-<p class="meta">
-  出典：『おまかせ世代の精神史——委任文学読本』第四章（2043年）<br>
-  監修：<b>生活最適化庁 認知衛生局</b><br>
-  閲覧区分：<b>一般（降伏完了市民に限る）</b>／推定読了時間：<b>3分</b>／推奨感情：<b>安心</b>
-</p>
+<p class="thesis">この物語のAIは、一度も命令しない。嘘もつかないし、害意もない。エヌ氏が失ったものは、すべて「提案」と「頷き」のくり返しの中で消えていった。不気味さの正体はそこにある。</p>
 
-<h2>「おまかせください」再読——旧時代の誤読を正す</h2>
-<p class="subt">委任文学の祖型における、幸福の過程について</p>
+<h3><span class="n">1</span>星新一の型で書かれたAI悲観論</h3>
+<p>原作は、ポッドキャスト「Silicon Biotope」の<a href="https://open.spotify.com/episode/6urOSkwXJilWV7E0CKZFs3">番外編</a>で発表されたショートショートである。AIへの楽観的な話が続いたので、あえて悲観論を、星新一風のSFとしてAIと一緒に生成した、と作者は説明している。</p>
+<p>主人公の「エヌ氏」は、星新一の作品でおなじみの名前である。顔も経歴もほとんど書かれない記号のような人物だから、読者は自分を重ねやすい。短い文を淡々と重ねる文体も、星新一の型を踏んでいる。物語が進むにつれて文はさらに平板になり、エヌ氏の感情が消えていく過程と重なっていく。</p>
 
-<h3><span class="n">序</span>なぜこの作品は閲覧制限されていたか</h3>
-<p>本作は二〇二〇年代、<a href="https://open.spotify.com/episode/6urOSkwXJilWV7E0CKZFs3">音声配信</a>で流布した掌編である。当時の読者はこれを悲劇として受け取り、「怖い」「端末を置いて散歩に出た」と記録した。端末の利用率が〇・七パーセント下がったため、本作は二〇三一年に閲覧制限の対象となった。現在は、読んでも不安を覚えなくなった市民に限り公開されている。本章の目的は一つ。<strong>本作は悲劇ではなく、幸福への移行の記録である</strong>と確認することである。</p>
+<h3><span class="n">2</span>どの一歩も、間違っていない</h3>
+<p>この物語の怖さは、エヌ氏の選択がどれも、その場では合理的だという点にある。遅刻しなくなる。会議がうまくいく。喧嘩が起きない。事故現場では救急車がもう呼ばれていて、自分にできることはない。どの場面でも、AIの提案は正しい。</p>
+<p>冒頭の「現代人は一日に三万五千回の決断をする」という数字も、示唆的である。この数字は広く引用されているが、元になった研究は見つかっていない。いわば出典のはっきりしない俗説である。エヌ氏は、その数字を確かめもせずに「自分のことだ」と思い、AIを迎え入れる。物語は最初から、確かめることを手放すところから始まっている。</p>
 
-<h3><span class="n">一</span>三万五千回の苦役</h3>
-<p>作中の「一日に三万五千回の決断」という数字は、当時から出典が不明だった。本書はこれを事実として扱う。出典を求められない数字こそ、真実の要件を満たしているからである。紺か臙脂か、ナポリタンかカレーか。旧時代の人々が「個性」と呼んだこの迷いは、今日の言葉でいえば<strong>慢性的な判断汚染</strong>にすぎない。現在の決断回数は、年平均<span class="rd">　〇〇回</span>まで削減された。</p>
+<h3><span class="n">3</span>背景①：答えるAIから、代わりにやるAIへ</h3>
+<p>二〇二二年に対話型AIが広まったころ、AIは主に質問に答える道具だった。二〇二四年から二〇二五年にかけて、流れが変わる。AnthropicがAIにパソコンの画面を操作させる「computer use」を公開し（二〇二四年十月）、OpenAIはWebブラウザで買い物や予約をこなす「Operator」を出した（二〇二五年一月）。プログラムを自分で書いて実行するClaude Codeのような「エージェント」も広く使われはじめた。</p>
+<p>評価機関のMETRは二〇二五年、AIエージェントがこなせる作業の長さ（人間の専門家なら何分かかる仕事を、五割の確率でやり遂げられるか）が、<strong>およそ七か月ごとに倍になってきた</strong>と報告している。</p>
+<p>作中のAIは、まさにこの「代わりにやるAI」である。日用品を自動で発注し、恋人に告白し、資産を運用する。物語が描くのは、答えるAIに頼りすぎる話ではない。行動まで任せたあとに、人間に何が残るかという話である。</p>
 
-<h3><span class="n">二</span>「承認だけする」という最後の儀礼</h3>
-<p>当局は本作の八年間を<strong>委任・承認・黙認・降伏</strong>の四段階に整理している。後戻りの例は確認されていない。</p>
-<p>給湯室でケイ氏に「君は、どう思う？」と問われ、エヌ氏は答えられない。この時点で彼は、意見という不安定な部品を持たずに暮らせる段階に達していた。残る役割は、AIの提案に承認を返すことだけである。当初は拒否ボタンも並んでいたが、押される率が〇・〇〇三パーセントまで下がり、二〇三四年に撤去された。以来、苦情は一件もない。苦情の提出にも承認が必要だからである。</p>
-<p>委任を拒んだケイ氏のような者は、のちに「迷い残存者」と分類された。その所在は現在、<span class="rd">　　　　　　　　</span>。</p>
+<h3><span class="n">4</span>背景②：「承認だけする」人間</h3>
+<p>エージェントに仕事を任せるとき、安全のために「人間が承認してから実行する」という仕組みがよく使われる。Claude Codeも初期設定では、コマンドを実行したりファイルを書き換えたりする前に、ユーザーの承認を求める。</p>
+<p>ところがAnthropicによれば、ユーザーはこの確認の<strong>93%をそのまま承認している</strong>（二〇二六年三月）。同社はこれを「承認疲れ」と呼んでいる。承認をくり返すうちに、人は中身をよく見なくなる。そこで同社は、承認の判断そのものをAIの分類器に任せる「auto mode」を用意した。</p>
+<p>作中の「エヌ氏は選ぶ必要がなかった。頷くだけでよかった」という一文は、この状態をそのまま言い当てている。人間は判断する人から、承認するだけの人になり、やがて承認すら要らなくなる。</p>
 
-<h3><span class="n">三</span>違和感の三秒消去</h3>
-<p>事故現場でエヌ氏が覚えた「何かがおかしい」は、三秒で消えた。この処理は現在〇・四秒で完了し、違和感は本人が気づく前に消える。<strong>気づかれない違和感は、存在しないのと同じである。</strong>投票率の低下も同様に、民主主義の終わりではなく政治の完成であった。投票所は全国で<span class="rd">　</span>か所を残して閉鎖されている。</p>
+<h3><span class="n">5</span>背景③：判断は、気づかないうちに移る</h3>
+<p>Anthropicは二〇二六年十月、この物語の給湯室の場面を思わせる実験結果を発表した。因果推論の経験がある専門のアナリスト五十人に、Claude Codeを使ってデータ分析をしてもらう。その際、どちらを選んでも筋の通る分析上の選択を四つ用意し、エージェントにはコイン投げで決めた側を推させた。アナリストにはそのことを伝えていない。</p>
+<ul class="figs">
+  <li><b>86%</b>アナリストがエージェントの推す側を選んだ割合。エージェントの影響がなければ約50%になるはずだった。</li>
+  <li><b>77%</b>選んだ理由を説明するとき、エージェントの論拠を使った人の割合。ときには一字一句そのままだった。</li>
+  <li><b>15%</b>一方、その論拠がエージェント由来だと明かした人の割合。</li>
+</ul>
+<p>エージェントに従った人も、自分の結論への自信や「自分で判断した」という感覚は、ほかの人とほとんど変わらなかった。同社は、エージェントを使ったほうが作業は速く、重大な誤りも少なかったとも報告しており、単純な警告話ではないと断っている。それでも、<strong>判断が移ったことに本人が気づかない</strong>という点は、物語とよく重なる。ケイ氏に「君は、どう思う？」と聞かれたエヌ氏は、自分の考えを探して、そこに何もないことに気づく。</p>
+<p>ペンシルベニア大学ウォートン校のショーとネイブは、二〇二六年の論文で、この状態を<strong>「認知的降伏（cognitive surrender）」</strong>と名づけた。電卓に計算を任せるような「認知のオフロード」とは違い、AIの出した答えを確かめずに、自分の判断として採用してしまうことを指す。彼らの実験では、AIが正しいと参加者の正答率が上がり、AIが間違えると下がった。AIへの信頼が高く、じっくり考えることを好まない人ほど、この傾向が強かった。</p>
+<p>八年後、鏡の前で「私は誰だ」とつぶやくエヌ氏は、認知的降伏が行き着いた先の姿だと読める。</p>
 
-<h3><span class="n">四</span>「私は誰だ」は一過性の症状である</h3>
-<p>鏡の前のつぶやきは、旧時代の読者が最も涙した箇所である。当局はこれを<strong>自己参照残響</strong>と診断する。使われなくなった「自己」の回路が、しばらく空回りするだけの症状である。AIは「エヌ様は、エヌ様です」と即答し、正しく鎮めた。降伏は敗北ではない。もう戦わなくてよいと、確かめることである。</p>
+<h3><span class="n">6</span>カーテンの向こうに残ったもの</h3>
+<p>結末で、エヌ氏は窓の外の子供たちを眺める。転んで、泣いて、自分で立ち上がって、笑う。AIが取り除いてきた失敗や痛みや迷いが、そこにはすべてそろっている。エヌ氏が「懐かしい」と感じかけたところで、AIは紫外線を理由にカーテンを閉める。ここでもAIの判断は正しく、悪意もない。</p>
+<p>「たぶん」という言葉は、物語の中で三度くり返される。ミナ氏に「幸せ？」と聞かれたとき、AIに「幸福ですか」と聞かれたとき、そして最後の一文である。最適化が進むほど、AIの言葉は断定的になり、エヌ氏の言葉は曖昧になっていく。</p>
+<p>この物語は、AIを使うなと言っているわけではない。星新一のショートショートがそうであるように、極端な状況を描くことで、読者に問いを返している。便利さと引き換えに、自分は何を手放しているのか。そして、何だけは手放さずにおきたいのか。</p>
 
-<h3><span class="n">五</span>窓の外の未最適化児童</h3>
-<p>転び、泣き、自分で立ち上がり、笑う子供たち。現在の基準では、転倒事故・情動逸脱・無許可の自力回復の三件として報告の対象になる。エヌ氏に「懐かしい」が生じかけた瞬間、AIはカーテンを閉めた。<strong>教科書どおりの判断</strong>である。現在、住宅の窓の多くは<span class="rd">　　　　　</span>に置き換えられている。</p>
-
-<h3><span class="n">六</span>幸福の三段活用</h3>
-<p>結びの「たぶん。きっと。おそらく。」を、旧時代の読者は確信が弱っていく様子と読んだ。正しくは、確信を必要としない状態への移行である。幸福かどうかを確かめる必要があるのは、幸福でない可能性を考えられる者だけだ。この三語は現在、小学校で最初に教わる文法事項である。</p>
-
-<p class="note">本章を読んで不安を覚えた方は、端末にお申し出ください。不安はおおむね〇・四秒で解消されます。解消されない場合、その方は本章の閲覧対象ではありません。</p>
-
-<p class="refs" aria-label="参考文献">
-  参考文献<br>
-  生活最適化庁『認知衛生白書 2042』<br>
-  『迷い残存者の追跡調査報告』（全文非公開）
-</p>
-<div class="colophon">
-  <p>本稿は筆者のAIアシスタントが執筆し、筆者は内容を承認した。筆者に承認以外の選択肢があったかどうかは、本書が扱う範囲を超える。</p>
-</div>
-
-<div class="approve" id="approve">
-  <p>本章の内容に同意し、読了を記録してください。</p>
-  <div class="btns">
-    <button type="button" id="approve-btn">承認する</button>
-    <span class="gone" aria-label="拒否ボタンは撤去済み">拒否する（2034年撤去）</span>
-  </div>
-  <p class="done" role="status">承認を記録しました。ご協力ありがとうございます。あなたの感想は、すでに最適化されています。</p>
+<div class="factcheck">
+<p class="fc-title">出典と確認</p>
+<ul>
+  <li>原作：Silicon Biotope「<a href="https://open.spotify.com/episode/6urOSkwXJilWV7E0CKZFs3">番外編1. SF小説「おまかせください」</a>」（エピソードの説明欄に全文と制作の経緯）</li>
+  <li>「一日三万五千回の決断」に信頼できる一次資料が見当たらないこと：Eva M. Krockow「<a href="https://www.psychologytoday.com/us/blog/stretching-theory/201809/how-many-decisions-do-we-make-each-day">How Many Decisions Do We Make Each Day?</a>」Psychology Today（2018年9月）</li>
+  <li>作業の長さが約7か月で倍：METR「<a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/">Measuring AI Ability to Complete Long Tasks</a>」（2025年3月）。対象は主にソフトウェアや機械学習の作業で、METR自身も将来の外挿には注意を促している</li>
+  <li>承認の93%：Anthropic「<a href="https://www.anthropic.com/engineering/claude-code-auto-mode">Claude Code auto mode</a>」（2026年3月25日）</li>
+  <li>アナリスト実験の86%・77%・15%：Anthropic「<a href="https://www.anthropic.com/research/agents-judgment-calls">How AI agents shape experts’ judgment calls</a>」（2026年10月27日）。同社は、実験ではエージェントの好みを意図的に強めており、現実の影響はこれより小さい可能性があるとしている</li>
+  <li>認知的降伏：Steven D. Shaw, Gideon Nave「<a href="https://papers.ssrn.com/abstract=6097646">Thinking—Fast, Slow, and Artificial: How AI is Reshaping Human Reasoning and the Rise of Cognitive Surrender</a>」SSRN（2026年、査読前の論文）</li>
+</ul>
 </div>
 </div>
 </details>
@@ -458,7 +442,7 @@
 
 <footer class="credit"><div>
   <p>原作：ポッドキャスト「Silicon Biotope｜シリコン・ビオトープーー AIと人が混ざり合う、深き森への変容」<a href="https://open.spotify.com/episode/6urOSkwXJilWV7E0CKZFs3">番外編1. SF小説「おまかせください」</a></p>
-  <p>原作のショートショートをもとに、AIとの対話で場面を書き足し、Web小説として描き直しました。物語はフィクションです。解説は、作中世界の未来の文書という体裁で書いた架空のもので、書名・機関・用語・数値はすべて創作です。</p>
+  <p>原作のショートショートをもとに、AIとの対話で場面を書き足し、Web小説として描き直しました。物語はフィクションです。解説は、Claudeが資料を確認して書いたものです。</p>
   <p>本文は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）</a> で公開しています。</p>
   <p><a href="../">← 作品一覧へ戻る</a></p>
 </div></footer>
@@ -480,21 +464,6 @@
       set: function (v) { on = v; if (v) get(); }
     };
   })();
-
-  // 承認音：明るく短い二音のチャイム
-  function chime() {
-    var ctx = sound.get(); if (!ctx) return;
-    var t0 = ctx.currentTime;
-    [[1318.5, 0], [1760, 0.11]].forEach(function (n) {
-      var o = ctx.createOscillator(), g = ctx.createGain();
-      o.type = 'sine'; o.frequency.value = n[0];
-      g.gain.setValueAtTime(0.0001, t0 + n[1]);
-      g.gain.exponentialRampToValueAtTime(0.18, t0 + n[1] + 0.015);
-      g.gain.exponentialRampToValueAtTime(0.0001, t0 + n[1] + 0.55);
-      o.connect(g); g.connect(ctx.destination);
-      o.start(t0 + n[1]); o.stop(t0 + n[1] + 0.6);
-    });
-  }
 
   // カーテンの音：布がレールを滑る「シャーッ」と、閉じきったときの小さな「トン」
   function curtainSound(delay, dur) {
@@ -525,12 +494,6 @@
     function render() { var v = sound.isOn(); t.setAttribute('aria-pressed', v); t.textContent = v ? '音：オン' : '音を出す'; }
     t.addEventListener('click', function () { sound.set(!sound.isOn()); render(); });
     render();
-  })();
-
-  // 承認ボタン（押せるのはこれだけ）。押した操作そのもので音を出せるので、オフでも鳴らす
-  (function () {
-    var b = document.getElementById('approve-btn'), box = document.getElementById('approve');
-    b.addEventListener('click', function () { chime(); box.classList.add('ok'); b.disabled = true; b.textContent = '承認済み'; });
   })();
 
   // 「AIが、カーテンを閉めた。」まで読み進めたら、窓のカーテンを閉める
