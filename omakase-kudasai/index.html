@@ -152,6 +152,14 @@
   .approve .gone { font: 400 .85rem/1 "DotGothic16", monospace; color: #8a8c90; text-decoration: line-through; padding: .8rem .4rem; }
   .approve .done { display: none; margin-top: .9rem; color: #0e6f7b; }
   .approve.ok .done { display: block; }
+
+  /* ---- 音の切り替え ---- */
+  .sound-toggle { position: fixed; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); z-index: 10;
+    font: 400 .8rem/1 "DotGothic16", monospace; letter-spacing: .05em; padding: .7rem 1rem; border-radius: 999px; cursor: pointer;
+    border: 1px solid rgba(25,182,201,.6); background: rgba(40,42,45,.82); color: #d8f4f7; backdrop-filter: blur(4px); }
+  .sound-toggle::before { content: "♪ "; color: var(--ai); }
+  .sound-toggle[aria-pressed="true"] { background: var(--ai); color: var(--ai-ink); }
+  .sound-toggle[aria-pressed="true"]::before { color: var(--ai-ink); }
 </style>
 </head>
 <body>
@@ -446,6 +454,8 @@
 </section>
 </main>
 
+<button type="button" id="sound-toggle" class="sound-toggle" aria-pressed="false">音を出す</button>
+
 <footer class="credit"><div>
   <p>原作：ポッドキャスト「Silicon Biotope｜シリコン・ビオトープーー AIと人が混ざり合う、深き森への変容」<a href="https://open.spotify.com/episode/6urOSkwXJilWV7E0CKZFs3">番外編1. SF小説「おまかせください」</a></p>
   <p>原作のショートショートをもとに、AIとの対話で場面を書き足し、Web小説として描き直しました。物語はフィクションです。解説は、作中世界の未来の文書という体裁で書いた架空のもので、書名・機関・用語・数値はすべて創作です。</p>
@@ -460,34 +470,81 @@
     document.querySelectorAll('a[href="#commentary"]').forEach(function (a) { a.addEventListener('click', function () { d.open = true; }); });
     window.addEventListener('hashchange', openIfHash); openIfHash();
   })();
-  // 承認ボタン（押せるのはこれだけ）
+  // ---- 効果音（音声ファイルは使わず、その場で合成する） ----
+  var sound = (function () {
+    var AC = window.AudioContext || window.webkitAudioContext, ctx = null, on = false;
+    function get() { if (!AC) return null; if (!ctx) ctx = new AC(); if (ctx.state === 'suspended') ctx.resume(); return ctx; }
+    return {
+      get: get,
+      isOn: function () { return on; },
+      set: function (v) { on = v; if (v) get(); }
+    };
+  })();
+
+  // 承認音：明るく短い二音のチャイム
+  function chime() {
+    var ctx = sound.get(); if (!ctx) return;
+    var t0 = ctx.currentTime;
+    [[1318.5, 0], [1760, 0.11]].forEach(function (n) {
+      var o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = 'sine'; o.frequency.value = n[0];
+      g.gain.setValueAtTime(0.0001, t0 + n[1]);
+      g.gain.exponentialRampToValueAtTime(0.18, t0 + n[1] + 0.015);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + n[1] + 0.55);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(t0 + n[1]); o.stop(t0 + n[1] + 0.6);
+    });
+  }
+
+  // カーテンの音：布がレールを滑る「シャーッ」と、閉じきったときの小さな「トン」
+  function curtainSound(delay, dur) {
+    var ctx = sound.get(); if (!ctx) return;
+    var t0 = ctx.currentTime + delay, len = Math.ceil(ctx.sampleRate * dur);
+    var buf = ctx.createBuffer(1, len, ctx.sampleRate), d = buf.getChannelData(0), last = 0;
+    for (var i = 0; i < len; i++) { last = last * 0.6 + (Math.random() * 2 - 1) * 0.4; d[i] = last; }
+    var src = ctx.createBufferSource(), bp = ctx.createBiquadFilter(), g = ctx.createGain();
+    src.buffer = buf; bp.type = 'bandpass'; bp.Q.value = 0.9;
+    bp.frequency.setValueAtTime(700, t0);
+    bp.frequency.linearRampToValueAtTime(2600, t0 + dur * 0.45);
+    bp.frequency.linearRampToValueAtTime(900, t0 + dur);
+    g.gain.setValueAtTime(0.0001, t0);
+    g.gain.exponentialRampToValueAtTime(0.35, t0 + dur * 0.3);
+    g.gain.setValueAtTime(0.35, t0 + dur * 0.7);
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    src.connect(bp); bp.connect(g); g.connect(ctx.destination);
+    src.start(t0); src.stop(t0 + dur);
+    var o = ctx.createOscillator(), og = ctx.createGain(), te = t0 + dur - 0.05;
+    o.type = 'sine'; o.frequency.setValueAtTime(110, te); o.frequency.exponentialRampToValueAtTime(55, te + 0.25);
+    og.gain.setValueAtTime(0.0001, te); og.gain.exponentialRampToValueAtTime(0.3, te + 0.01); og.gain.exponentialRampToValueAtTime(0.0001, te + 0.3);
+    o.connect(og); og.connect(ctx.destination); o.start(te); o.stop(te + 0.35);
+  }
+
+  // 音のオン・オフ（初期はオフ。ブラウザはクリックなしでは音を出させないため）
+  (function () {
+    var t = document.getElementById('sound-toggle');
+    function render() { var v = sound.isOn(); t.setAttribute('aria-pressed', v); t.textContent = v ? '音：オン' : '音を出す'; }
+    t.addEventListener('click', function () { sound.set(!sound.isOn()); render(); });
+    render();
+  })();
+
+  // 承認ボタン（押せるのはこれだけ）。押した操作そのもので音を出せるので、オフでも鳴らす
   (function () {
     var b = document.getElementById('approve-btn'), box = document.getElementById('approve');
-    // 承認音：明るく短い二音のチャイム（音声ファイルは使わず、その場で合成する）
-    function chime() {
-      var AC = window.AudioContext || window.webkitAudioContext;
-      if (!AC) return;
-      var ctx = new AC(), t0 = ctx.currentTime;
-      [[1318.5, 0], [1760, 0.11]].forEach(function (n) {
-        var o = ctx.createOscillator(), g = ctx.createGain();
-        o.type = 'sine'; o.frequency.value = n[0];
-        g.gain.setValueAtTime(0.0001, t0 + n[1]);
-        g.gain.exponentialRampToValueAtTime(0.18, t0 + n[1] + 0.015);
-        g.gain.exponentialRampToValueAtTime(0.0001, t0 + n[1] + 0.55);
-        o.connect(g); g.connect(ctx.destination);
-        o.start(t0 + n[1]); o.stop(t0 + n[1] + 0.6);
-      });
-      setTimeout(function () { ctx.close(); }, 1200);
-    }
     b.addEventListener('click', function () { chime(); box.classList.add('ok'); b.disabled = true; b.textContent = '承認済み'; });
   })();
+
   // 「AIが、カーテンを閉めた。」まで読み進めたら、窓のカーテンを閉める
   (function () {
     var w = document.getElementById('window');
     var t = document.getElementById('close-curtain');
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function close() {
+      w.classList.add('closed');
+      if (sound.isOn()) { if (still) curtainSound(0, 0.5); else curtainSound(0.6, 2.6); }
+    }
     if (!('IntersectionObserver' in window)) { w.classList.add('closed'); return; }
     var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { w.classList.add('closed'); io.disconnect(); } });
+      es.forEach(function (e) { if (e.isIntersecting) { close(); io.disconnect(); } });
     }, { rootMargin: '0px 0px -15% 0px' });
     io.observe(t);
   })();
