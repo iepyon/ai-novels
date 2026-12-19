@@ -16,6 +16,7 @@ AIとの対話で生成し、人が編集した小説の置き場です。
 | --- | --- | --- |
 | ドン・キホーテ・デ・ラ・プロンプタ | AIの出力に天啓を見た定年退職エンジニアが、AI従士サンチョと「点と点を繋ぎすぎる」冒険に出る。全八章。 | [ページを開く](https://iepyon.github.io/ai-novels/don-quixote-de-la-prompta/) |
 | ときめきの懐疑 | 1637年冬、片づけの本に従ってデカルトがすべてを捨てはじめる短編。史実を確かめた解説つき。初出は [note](https://note.com/iepyon/n/n71a04e9c3968)。 | [ページを開く](https://iepyon.github.io/ai-novels/tokimeki-no-kaigi/) |
+| おまかせください | 決断に疲れたエヌ氏がAIに人生を委ね、八年かけてすべてを最適化されていくSF短編。ポッドキャスト「Silicon Biotope」番外編1のショートショートを描き直したもの。 | [ページを開く](https://iepyon.github.io/ai-novels/omakase-kudasai/) |
 
 ## 構成
 
@@ -32,6 +33,9 @@ ai-novels/
     ├── index.html                  本編と解説
     ├── og.png
     └── img/*.svg                   差し絵（3枚）
+└── omakase-kudasai/
+    ├── index.html                  本編
+    └── og.png
 ```
 
 新しい作品は、フォルダを1つ足して `index.html` を置き、トップの `index.html` と この README の一覧に1行足せば公開できます。
