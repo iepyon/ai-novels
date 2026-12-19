@@ -11,45 +11,56 @@
 <meta property="og:url" content="https://iepyon.github.io/ai-novels/">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=DotGothic16&family=Shippori+Mincho+B1:wght@500;700;800&display=swap">
 <style>
-  :root { --bg:#faf8f3; --fg:#2b2a27; --muted:#77736a; --rule:#ddd8cc; --accent:#8a3b2e; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#1c1b19; --fg:#e6e2d8; --muted:#9b968a; --rule:#3a3833; --accent:#d98b74; }
-  }
-  body { margin:0; background:var(--bg); color:var(--fg);
-    font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP",serif; line-height:1.9; }
-  main { max-width:36em; margin:0 auto; padding:4rem 1.25rem 5rem; }
-  h1 { font-size:1.6rem; letter-spacing:.05em; margin:0 0 .5rem; }
-  .lead { color:var(--muted); margin:0 0 3rem; }
-  ul.works { list-style:none; padding:0; margin:0; border-top:1px solid var(--rule); }
-  ul.works li { border-bottom:1px solid var(--rule); }
-  ul.works a { display:block; padding:1.4rem 0; text-decoration:none; color:var(--fg); }
-  ul.works a:hover .title { color:var(--accent); }
-  .title { font-size:1.2rem; font-weight:bold; display:block; }
-  .sub { color:var(--muted); font-size:.92rem; display:block; }
-  .meta { color:var(--muted); font-size:.8rem; font-family:sans-serif; display:block; margin-top:.4rem; }
-  footer { margin-top:4rem; font-family:sans-serif; font-size:.8rem; color:var(--muted); line-height:1.8; }
-  footer a { color:var(--accent); }
+  :root { color-scheme: light dark; --night:#121420; --moon:#f3c34f; --ver:#e5482b;
+    --paper: light-dark(#f6f1e6,#15161d); --ink: light-dark(#23211c,#e9e5da); --mute: light-dark(#7a7365,#9a958a); --rule: light-dark(#dcd3c1,#2d2f3c); }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:500 16px/1.9 "Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif; }
+  header { background: radial-gradient(circle at 85% 20%, #2a2e48 0, var(--night) 60%); color:#f4efe2; padding:4.5rem max(5vw,1.25rem) 3.5rem; }
+  .in { max-width:44rem; margin:0 auto; }
+  .kicker { font:400 .85rem/1.6 "DotGothic16",monospace; color:var(--moon); letter-spacing:.15em; margin:0 0 .8rem; }
+  h1 { font:400 clamp(2.6rem,10vw,4.4rem)/1 "Dela Gothic One",sans-serif; margin:0 0 1.2rem; }
+  h1 b { color:var(--moon); font-weight:400; }
+  .lead { margin:0; color:#d9d2c1; font-weight:700; }
+  main { padding:3rem max(5vw,1.25rem) 4rem; }
+  ul.works { list-style:none; padding:0; margin:0 auto; max-width:44rem; }
+  ul.works a { display:block; padding:1.6rem 1.5rem 1.5rem; text-decoration:none; color:var(--ink);
+    border:3px solid var(--ink); border-radius:14px; box-shadow:6px 6px 0 var(--ver); transition:transform .15s, box-shadow .15s; }
+  ul.works a:hover { transform:translate(-2px,-2px); box-shadow:8px 8px 0 var(--ver); }
+  .no { font:400 .8rem/1 "DotGothic16",monospace; color:var(--ver); letter-spacing:.1em; display:block; margin-bottom:.7rem; }
+  .title { font:400 1.5rem/1.35 "Dela Gothic One",sans-serif; display:block; }
+  .sub { color:var(--mute); font-weight:700; display:block; margin-top:.3rem; }
+  .meta { font:400 .8rem/1.6 "DotGothic16",monospace; color:var(--mute); display:block; margin-top:.8rem; }
+  footer { max-width:calc(44rem + 2 * max(5vw,1.25rem)); margin:0 auto; padding:0 max(5vw,1.25rem) 3rem; font:400 .8rem/1.8 "DotGothic16",monospace; color:var(--mute); }
+  footer a { color:var(--ver); }
+  @media (prefers-reduced-motion: reduce) { ul.works a { transition:none; } }
 </style>
 </head>
 <body>
+<header>
+  <div class="in">
+    <p class="kicker">GENERATED WITH AI / EDITED BY HUMAN</p>
+    <h1>ai-<b>novels</b></h1>
+    <p class="lead">AIとの対話で生成し、人が編集した小説の置き場です。</p>
+  </div>
+</header>
 <main>
-  <h1>ai-novels</h1>
-  <p class="lead">AIとの対話で生成し、人が編集した小説の置き場です。</p>
-
   <ul class="works">
     <li>
       <a href="don-quixote-de-la-prompta/">
+        <span class="no">No.001</span>
         <span class="title">ドン・キホーテ・デ・ラ・プロンプタ</span>
         <span class="sub">——あるいは、点と点を繋ぎすぎた男の物語</span>
         <span class="meta">全八章／2026年12月</span>
       </a>
     </li>
   </ul>
-
-  <footer>
-    <p>作品はすべてフィクションです。本文は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a> で公開しています。</p>
-  </footer>
 </main>
+<footer>
+  <p>作品はすべてフィクションです。本文は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a> で公開しています。</p>
+</footer>
 </body>
 </html>
