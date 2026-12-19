@@ -35,6 +35,10 @@
   .title { font:400 1.5rem/1.35 "Dela Gothic One",sans-serif; display:block; }
   .sub { color:var(--mute); font-weight:700; display:block; margin-top:.3rem; }
   .meta { font:400 .8rem/1.6 "DotGothic16",monospace; color:var(--mute); display:block; margin-top:.8rem; }
+  .notice { max-width:44rem; margin:0 auto 2.4rem; padding:1.1rem 1.3rem; border-radius:12px; background: light-dark(#ece4d4,#1d1f2b); border-left:5px solid var(--moon); font-size:.92rem; line-height:1.85; }
+  .notice .nt { margin:0 0 .3rem; font:400 .85rem/1.6 "DotGothic16",monospace; letter-spacing:.12em; color: light-dark(#9a6b00, var(--moon)); }
+  .notice ul { margin:0; padding-left:1.2em; }
+  .notice li { margin:.2em 0; }
   footer { max-width:calc(44rem + 2 * max(5vw,1.25rem)); margin:0 auto; padding:0 max(5vw,1.25rem) 3rem; font:400 .8rem/1.8 "DotGothic16",monospace; color:var(--mute); }
   footer a { color:var(--ver); }
   @media (prefers-reduced-motion: reduce) { ul.works a { transition:none; } }
@@ -49,6 +53,14 @@
   </div>
 </header>
 <main>
+  <aside class="notice" aria-label="ご注意">
+    <p class="nt">ご注意</p>
+    <ul>
+      <li>ここにある小説は、生成AI（Claude、Geminiなど）が書いた文章をもとに、人が選んで編集したものです。</li>
+      <li>物語はフィクションです。実在の人物・作品・出来事が出てきますが、描かれた内容は創作で、事実とは限りません。</li>
+      <li>作品に付けた解説は事実を確かめて書いていますが、誤りが残っている可能性があります。</li>
+    </ul>
+  </aside>
   <ul class="works">
     <li>
       <a href="don-quixote-de-la-prompta/">
