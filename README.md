@@ -32,22 +32,22 @@ ai-novels/
 │   ├── index.html                  小説本体
 │   ├── og.png                      SNS共有用の画像（1200×630）
 │   └── img/ch1.svg … ch8.svg       各章の差し絵
-└── tokimeki-no-kaigi/
-    ├── index.html                  本編と解説
-    ├── og.png
-    └── img/*.svg                   差し絵（3枚）
-└── omakase-kudasai/
-    ├── index.html                  本編と解説
-    ├── og.png
-    └── img/ai-1.svg … ai-5.svg     AIアシスタントの差し絵（5枚）
-└── kanban-ga-kaettekuru-hi/
-    ├── index.html                  本編
-    ├── og.png
-    └── img/*.svg                   動く挿絵（8枚）
-└── ai-shinkyo-kyosokyoku/
-    ├── index.html                  本編と舞台設定メモ
-    ├── og.png
-    └── img/*.svg                   動く挿絵（5枚）
+├── tokimeki-no-kaigi/
+│   ├── index.html                  本編と解説
+│   ├── og.png
+│   └── img/*.svg                   差し絵（3枚）
+├── omakase-kudasai/
+│   ├── index.html                  本編と解説
+│   ├── og.png
+│   └── img/ai-1.svg … ai-5.svg     AIアシスタントの差し絵（5枚）
+├── kanban-ga-kaettekuru-hi/
+│   ├── index.html                  本編
+│   ├── og.png
+│   └── img/*.svg                   動く挿絵（8枚）
+├── ai-shinkyo-kyosokyoku/
+│   ├── index.html                  本編と舞台設定メモ
+│   ├── og.png
+│   └── img/*.svg                   動く挿絵（5枚）
 └── akaten-no-koma/
     ├── index.html                  本編
     ├── og.png
