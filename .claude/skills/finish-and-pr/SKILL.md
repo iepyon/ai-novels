@@ -27,7 +27,7 @@ node scripts/shoot.mjs <slug> --full     # ページ全体を1枚で
 
 画像は `.shots/`（git 管理外）に出る。Read で開いて、文字の詰まり、吹き出しや図の崩れ、スマホ幅での横はみ出し、挿絵の位置を確かめる。スクリプトはコンソールエラー・読み込み失敗・横はみ出しも報告する。ユーザーに見せる画像は `--scale=2` で撮る。
 
-手で見たいときは `node scripts/serve.mjs 8000`（または `python3 -m http.server`）。
+手で見たいときは `node scripts/serve.mjs 8000`。
 
 ## 3. コミット
 

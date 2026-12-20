@@ -18,13 +18,14 @@ node scripts/shoot.mjs <slug> / [--full] [--dark] [--reduced] [--scale=2]
                                            # screenshots at PC 1280px and phone 390px into .shots/ (gitignored); reports console errors, 404s, horizontal overflow
 node scripts/make_og.mjs <src.svg|src.html> <slug>/og.png [--at=SECONDS]   # render a 1200×630 OG image
 node scripts/serve.mjs 8000                # local preview server
+python3 scripts/stats.py <slug> [...]      # body character count per chapter (+ dialogue ratio, appendix count) for compress/expand work
 ```
 
 The scripts need no install: Playwright is global, so `shoot.mjs` / `make_og.mjs` load it via `createRequire`. Run `check_site.py` before every commit and look at the screenshots (Read the PNGs) after any visual change.
 
 ## Harness (`.claude/`)
 
-Skills reflect the recurring workflows from past sessions: `new-work` (add a work: folder, page, og.png, top page + README), `review-passes` (one review lens per pass, one commit per pass), `fact-check` (commentary/appendix claims against primary sources), `illustrate` (SVG illustrations, inline diagrams, animated art, og.png), `finish-and-pr` (checks, screenshots, commit/PR format). Subagents: `story-reviewer` (independent read on one lens, reports only) and `fact-checker` (verifies claims, reports only).
+Skills reflect the recurring workflows from past sessions: `write-draft` (write, rewrite or compress the prose itself: design memo → chapters → length), `new-work` (put a work on the site: folder, page, og.png, top page + README), `review-passes` (one review lens per pass, one commit per pass), `fact-check` (commentary/appendix claims against primary sources), `illustrate` (SVG illustrations, inline diagrams, animated art, og.png), `finish-and-pr` (checks, screenshots, commit/PR format). Subagents: `story-reviewer` (independent read on one lens, reports only) and `fact-checker` (verifies claims, reports only).
 
 ## Structure
 
