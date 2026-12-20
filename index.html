@@ -4,44 +4,73 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ai-novels｜AIと書いた小説</title>
-<meta name="description" content="AIとの対話で生成し、人が編集した小説の置き場です。">
+<meta name="description" content="AIと書いて、人が削った小説の本棚。AIに人生を任せる男、AIの出力に天啓を見る男、AIの開発を止めようとする男。いまのAIをめぐる、可笑しくて少し怖い話。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ai-novels｜AIと書いた小説">
-<meta property="og:description" content="AIとの対話で生成し、人が編集した小説の置き場です。">
+<meta property="og:description" content="AIと書いて、人が削った小説の本棚。いまのAIをめぐる、可笑しくて少し怖い話。">
 <meta property="og:url" content="https://iepyon.github.io/ai-novels/">
+<meta property="og:site_name" content="ai-novels">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:image" content="https://iepyon.github.io/ai-novels/don-quixote-de-la-prompta/og.png">
+<meta property="og:image" content="https://iepyon.github.io/ai-novels/akaten-no-koma/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
 <style>
   :root { color-scheme: light dark; --night:#121420; --moon:#f3c34f; --ver:#e5482b;
-    --paper: light-dark(#f6f1e6,#15161d); --ink: light-dark(#23211c,#e9e5da); --mute: light-dark(#7a7365,#9a958a); --rule: light-dark(#dcd3c1,#2d2f3c); }
+    --paper: light-dark(#f6f1e6,#15161d); --card: light-dark(#fffdf7,#1b1c25); --ink: light-dark(#23211c,#e9e5da);
+    --mute: light-dark(#6f6859,#a19c90); --rule: light-dark(#dcd3c1,#2d2f3c); }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--paper); color:var(--ink); font:500 16px/1.9 "Zen Kaku Gothic New","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif; }
+  .in { max-width:60rem; margin:0 auto; }
+
   header { background: radial-gradient(circle at 85% 20%, #2a2e48 0, var(--night) 60%); color:#f4efe2; padding:4.5rem max(5vw,1.25rem) 3.5rem; }
-  .in { max-width:44rem; margin:0 auto; }
   .kicker { font:400 .85rem/1.6 "DotGothic16",monospace; color:var(--moon); letter-spacing:.15em; margin:0 0 .8rem; }
-  h1 { font:400 clamp(2.6rem,10vw,4.4rem)/1 "Dela Gothic One",sans-serif; margin:0 0 1.2rem; }
+  h1 { font:400 clamp(2.6rem,10vw,4.4rem)/1 "Dela Gothic One",sans-serif; margin:0 0 1.4rem; }
   h1 b { color:var(--moon); font-weight:400; }
-  .lead { margin:0; color:#d9d2c1; font-weight:700; }
+  .lead { margin:0 0 .6rem; font:700 clamp(1.1rem,3.6vw,1.35rem)/1.7 "Zen Kaku Gothic New",sans-serif; }
+  .lead2 { margin:0; color:#cfc8b7; max-width:38rem; }
+  .count { margin:1.6rem 0 0; font:400 .8rem/1.6 "DotGothic16",monospace; color:#9fa3b8; letter-spacing:.1em; }
+
   main { padding:3rem max(5vw,1.25rem) 4rem; }
-  ul.works { list-style:none; padding:0; margin:0 auto; max-width:44rem; display:grid; gap:1.8rem; }
-  ul.works a { display:block; padding:1.6rem 1.5rem 1.5rem; text-decoration:none; color:var(--ink);
-    border:3px solid var(--ink); border-radius:14px; box-shadow:6px 6px 0 var(--ver); transition:transform .15s, box-shadow .15s; }
-  ul.works a:hover { transform:translate(-2px,-2px); box-shadow:8px 8px 0 var(--ver); }
-  .no { font:400 .8rem/1 "DotGothic16",monospace; color:var(--ver); letter-spacing:.1em; display:block; margin-bottom:.7rem; }
-  .title { font:400 1.5rem/1.35 "Dela Gothic One",sans-serif; display:block; }
-  .sub { color:var(--mute); font-weight:700; display:block; margin-top:.3rem; }
-  .meta { font:400 .8rem/1.6 "DotGothic16",monospace; color:var(--mute); display:block; margin-top:.8rem; }
-  .notice { max-width:44rem; margin:0 auto 2.4rem; padding:1.1rem 1.3rem; border-radius:12px; background: light-dark(#ece4d4,#1d1f2b); border-left:5px solid var(--moon); font-size:.92rem; line-height:1.85; }
+  h2 { font:400 .85rem/1.6 "DotGothic16",monospace; letter-spacing:.18em; color:var(--ver); margin:0 0 1rem; }
+
+  /* 最新作 */
+  .feature { display:grid; gap:0; text-decoration:none; color:var(--ink); background:var(--card);
+    border:3px solid var(--ink); border-radius:16px; overflow:hidden; box-shadow:7px 7px 0 var(--ver); margin:0 0 3.2rem;
+    transition:transform .15s, box-shadow .15s; }
+  .feature:hover { transform:translate(-2px,-2px); box-shadow:9px 9px 0 var(--ver); }
+  @media (min-width:50em) { .feature { grid-template-columns: 1.35fr 1fr; align-items:center; } }
+  .feature img { display:block; width:100%; height:auto; align-self:center; aspect-ratio:1200/630; object-fit:cover; border-bottom:3px solid var(--ink); }
+  @media (min-width:50em) { .feature img { border-bottom:0; border-right:3px solid var(--ink); } }
+  .feature .txt { padding:1.5rem 1.5rem 1.6rem; }
+  .feature .title { font-size:clamp(1.5rem,4.4vw,1.9rem); }
+  .feature .logline { font-size:1rem; }
+
+  /* 一覧 */
+  ul.works { list-style:none; padding:0; margin:0; display:grid; gap:1.8rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+  ul.works a { display:flex; flex-direction:column; height:100%; text-decoration:none; color:var(--ink); background:var(--card);
+    border:3px solid var(--ink); border-radius:14px; overflow:hidden; box-shadow:5px 5px 0 var(--ink); transition:transform .15s, box-shadow .15s; }
+  ul.works a:hover { transform:translate(-2px,-2px); box-shadow:7px 7px 0 var(--ver); }
+  ul.works img { display:block; width:100%; height:auto; flex:none; aspect-ratio:1200/630; object-fit:cover; border-bottom:3px solid var(--ink); }
+  ul.works .txt { padding:1.1rem 1.2rem 1.3rem; display:flex; flex-direction:column; flex:1; }
+
+  .no { font:400 .78rem/1 "DotGothic16",monospace; color:var(--ver); letter-spacing:.1em; display:block; margin-bottom:.6rem; }
+  .title { font:400 1.3rem/1.35 "Dela Gothic One",sans-serif; display:block; }
+  .logline { display:block; margin-top:.6rem; font-size:.92rem; line-height:1.85; }
+  .tags { display:flex; flex-wrap:wrap; gap:.4rem; margin-top:auto; padding-top:.9rem; }
+  .tags span { font:400 .72rem/1.5 "DotGothic16",monospace; padding:.1rem .55rem; border:1.5px solid var(--ink); border-radius:999px; color:var(--mute); }
+  .tags span.g { background:var(--moon); color:#23211c; border-color:#23211c; }
+
+  .notice { max-width:60rem; margin:3.5rem auto 0; padding:1.1rem 1.3rem; border-radius:12px; background: light-dark(#ece4d4,#1d1f2b); border-left:5px solid var(--moon); font-size:.88rem; line-height:1.85; }
   .notice .nt { margin:0 0 .3rem; font:400 .85rem/1.6 "DotGothic16",monospace; letter-spacing:.12em; color: light-dark(#9a6b00, var(--moon)); }
   .notice ul { margin:0; padding-left:1.2em; }
   .notice li { margin:.2em 0; }
-  footer { max-width:calc(44rem + 2 * max(5vw,1.25rem)); margin:0 auto; padding:0 max(5vw,1.25rem) 3rem; font:400 .8rem/1.8 "DotGothic16",monospace; color:var(--mute); }
+  footer { max-width:calc(60rem + 2 * max(5vw,1.25rem)); margin:0 auto; padding:0 max(5vw,1.25rem) 3rem; font:400 .8rem/1.8 "DotGothic16",monospace; color:var(--mute); }
   footer a { color:var(--ver); }
-  @media (prefers-reduced-motion: reduce) { ul.works a { transition:none; } }
+  @media (prefers-reduced-motion: reduce) { .feature, ul.works a { transition:none; } }
 </style>
 </head>
 <body>
@@ -49,68 +78,93 @@
   <div class="in">
     <p class="kicker">GENERATED WITH AI / EDITED BY HUMAN</p>
     <h1>ai-<b>novels</b></h1>
-    <p class="lead">AIとの対話で生成し、人が編集した小説の置き場です。</p>
+    <p class="lead">AIと書いて、人が削った小説の本棚。</p>
+    <p class="lead2">AIに人生を任せる男。AIの出力に天啓を見る男。AIの開発を止めようとして、踊る男。いまのAIをめぐる、可笑しくて少し怖い話を置いています。</p>
+    <p class="count">6 STORIES ／ 最終更新 2026.12</p>
   </div>
 </header>
+
 <main>
-  <aside class="notice" aria-label="ご注意">
-    <p class="nt">ご注意</p>
-    <ul>
-      <li>ここにある小説は、生成AI（Claude、Geminiなど）が書いた文章をもとに、人が選んで編集したものです。</li>
-      <li>物語はフィクションです。実在の人物・作品・出来事が出てきますが、描かれた内容は創作で、事実とは限りません。</li>
-      <li>作品に付けた解説は事実を確かめて書いていますが、誤りが残っている可能性があります。</li>
-  </ul>
-  </aside>
-  <ul class="works">
-    <li>
-      <a href="don-quixote-de-la-prompta/">
-        <span class="no">No.001</span>
-        <span class="title">ドン・キホーテ・デ・ラ・プロンプタ</span>
-        <span class="sub">——あるいは、点と点を繋ぎすぎた男の物語</span>
-        <span class="meta">全八章／2026年12月</span>
-      </a>
-    </li>
-    <li>
-      <a href="tokimeki-no-kaigi/">
-        <span class="no">No.002</span>
-        <span class="title">ときめきの懐疑</span>
-        <span class="sub">デカルトが「ときめくものだけ残せ」に従ったら。史実の解説つき</span>
-        <span class="meta">短編／2026年2月</span>
-      </a>
-    </li>
-    <li>
-      <a href="omakase-kudasai/">
-        <span class="no">No.003</span>
-        <span class="title">おまかせください</span>
-        <span class="sub">人生のすべてをAIに委ねた男の、最適な八年間。AIエージェントの時代を読み解く解説つき</span>
-        <span class="meta">SF短編／2026年12月</span>
-      </a>
-    </li>
-    <li>
-      <a href="kanban-ga-kaettekuru-hi/">
-        <span class="no">No.004</span>
-        <span class="title">カンバンが帰ってくる日</span>
-        <span class="sub">AIの時代に肩書きを失いかけたスクラムマスターと、いなくなった猫の半年</span>
-        <span class="meta">全十章／2026年11月</span>
-      </a>
-    </li>
-    <li>
-      <a href="ai-shinkyo-kyosokyoku/">
-        <span class="no">No.005</span>
-        <span class="title">AI信教狂騒曲 ―インターネットは死んだ―</span>
-        <span class="sub">すべてをAIに任せる男の家に、納豆四百キロが届いた。世界がネットを止めるまでのドタバタSF</span>
-        <span class="meta">全三部／2026年10月</span>
-      </a>
-    </li>
-    <li>
-      <a href="akaten-no-koma/">
+  <div class="in">
+    <h2>NEW ／ 最新作</h2>
+    <a class="feature" href="akaten-no-koma/">
+      <img src="akaten-no-koma/og.png" width="1200" height="630" alt="">
+      <span class="txt">
         <span class="no">No.006</span>
         <span class="title">赤点のコマ ―AI開発期末試験法―</span>
-        <span class="sub">どの会社も「自社だけでは止められない」。だから全員で、同時に、恥をかく。前半ハードSF、後半ドタバタSF</span>
-        <span class="meta">全十章／2026年12月</span>
-      </a>
-    </li>
-  </ul>
+        <span class="logline">AIの開発を数万体のAIに任せ、週に一度署名するだけだった男が、自分の署名を何ひとつ理解していなかったと気づく。どの会社も「自社だけでは止められない」。だから全員で、同時に、恥をかく。</span>
+        <span class="tags"><span class="g">ハードSF → ドタバタSF</span><span>全十章</span><span>背景資料つき</span><span>2026.12</span></span>
+      </span>
+    </a>
+
+    <h2>ALL STORIES ／ すべての作品</h2>
+    <ul class="works">
+      <li>
+        <a href="ai-shinkyo-kyosokyoku/">
+          <img src="ai-shinkyo-kyosokyoku/og.png" width="1200" height="630" alt="" loading="lazy">
+          <span class="txt">
+            <span class="no">No.005</span>
+            <span class="title">AI信教狂騒曲 ―インターネットは死んだ―</span>
+            <span class="logline">すべてをAIに任せる男の家に、納豆四百キロが届いた。そこから世界がネットを止めるまで。</span>
+            <span class="tags"><span class="g">ドタバタSF</span><span>全三部</span><span>動く挿絵</span><span>2026.10</span></span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a href="kanban-ga-kaettekuru-hi/">
+          <img src="kanban-ga-kaettekuru-hi/og.png" width="1200" height="630" alt="" loading="lazy">
+          <span class="txt">
+            <span class="no">No.004</span>
+            <span class="title">カンバンが帰ってくる日</span>
+            <span class="logline">AIの時代に肩書きを失いかけたスクラムマスターと、いなくなった猫カンバンの半年。</span>
+            <span class="tags"><span class="g">ヒューマンドラマ</span><span>全十章</span><span>動く挿絵</span><span>2026.11</span></span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a href="omakase-kudasai/">
+          <img src="omakase-kudasai/og.png" width="1200" height="630" alt="" loading="lazy">
+          <span class="txt">
+            <span class="no">No.003</span>
+            <span class="title">おまかせください</span>
+            <span class="logline">決断に疲れたエヌ氏は、AIに「おまかせください」と言われた。それから八年、生活はすみずみまで最適化されていく。</span>
+            <span class="tags"><span class="g">SF短編</span><span>解説つき</span><span>2026.12</span></span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a href="tokimeki-no-kaigi/">
+          <img src="tokimeki-no-kaigi/og.png" width="1200" height="630" alt="" loading="lazy">
+          <span class="txt">
+            <span class="no">No.002</span>
+            <span class="title">ときめきの懐疑</span>
+            <span class="logline">1637年の冬、デカルトが「ときめくものだけ残せ」に従って、すべてを捨てはじめる。</span>
+            <span class="tags"><span class="g">歴史コメディ</span><span>短編</span><span>史実の解説つき</span><span>2026.02</span></span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a href="don-quixote-de-la-prompta/">
+          <img src="don-quixote-de-la-prompta/og.png" width="1200" height="630" alt="" loading="lazy">
+          <span class="txt">
+            <span class="no">No.001</span>
+            <span class="title">ドン・キホーテ・デ・ラ・プロンプタ</span>
+            <span class="logline">AIの出力に天啓を見た定年退職エンジニアが、AI従士サンチョと「点と点を繋ぎすぎる」冒険に出る。</span>
+            <span class="tags"><span class="g">冒険コメディ</span><span>全八章</span><span>2026.12</span></span>
+          </span>
+        </a>
+      </li>
+    </ul>
+
+    <aside class="notice" aria-label="ご注意">
+      <p class="nt">ご注意</p>
+      <ul>
+        <li>ここにある小説は、生成AI（Claude、Geminiなど）が書いた文章をもとに、人が選んで編集したものです。</li>
+        <li>物語はフィクションです。実在の人物・作品・出来事が出てくることがありますが、描かれた内容は創作で、事実とは限りません。</li>
+        <li>作品に付けた解説は事実を確かめて書いていますが、誤りが残っている可能性があります。</li>
+      </ul>
+    </aside>
+  </div>
 </main>
 <footer>
   <p>作品はすべてフィクションです。本文は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a> で公開しています。</p>
