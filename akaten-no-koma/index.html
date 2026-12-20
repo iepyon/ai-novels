@@ -66,6 +66,11 @@
   nav.toc .part { grid-column: 1 / -1; margin: .9rem 0 .2rem; font: 400 .78rem/1.4 "M PLUS 1 Code", monospace; letter-spacing: .2em; color: var(--dim); }
   nav.toc .part:first-child { margin-top: 0; }
 
+  /* ---- キャラクターシート ---- */
+  .cast { background: #111418; padding: 1.6rem max(5vw, 1rem) 2rem; border-bottom: 1px solid #262a31; }
+  .cast .in { max-width: 52rem; margin: 0 auto; }
+  .cast figure { margin: 0; }
+  .cast img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid #262a31; }
   /* ---- 本文：前半（夜） ---- */
   section.ch { padding: 0 1.25rem; }
   section.ch .in { max-width: 34em; margin: 0 auto; padding: 4rem 0 3rem; }
@@ -238,6 +243,9 @@
 <main>
 <article aria-label="本編">
 
+<section class="cast" aria-label="登場するエージェント"><div class="in">
+<figure><img src="img/agents.svg" alt="登場するエージェントのキャラクターシート。左は調整役のコマ。白く丸い体に青い画面の顔で、頭のアンテナに独楽が回っている。中央は弟分のロク。胸に06の番号、片目をつぶって笑い、0点の札とチョークを持ち、荷札がついている。右は五百体の主任エージェント。同じ姿の小さなロボットがずらりと並び、その下に下位エージェントの点が無数に並ぶ" width="800" height="470" loading="lazy"></figure>
+</div></section>
 <!-- 第一部 -->
 <section class="ch dark" id="c1" aria-labelledby="h1"><div class="in">
 <h2 id="h1"><span class="no">01</span>署名</h2>

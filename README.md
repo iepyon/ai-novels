@@ -51,7 +51,9 @@ ai-novels/
 └── akaten-no-koma/
     ├── index.html                  本編
     ├── og.png
-    └── img/cover.svg               表紙の絵（独楽が回る）
+    └── img/
+        ├── cover.svg               表紙の絵（独楽が回る）
+        └── agents.svg              エージェントのキャラクターシート（「おまかせください」のAIを流用）
 ```
 
 新しい作品は、フォルダを1つ足して `index.html` を置き、トップの `index.html` と この README の一覧に1行足せば公開できます。
