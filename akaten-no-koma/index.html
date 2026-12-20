@@ -86,6 +86,15 @@
   p.cold { text-indent: 0; text-align: center; font-weight: 700; letter-spacing: .06em; margin: 2.2em 0; color: #eceae4; }
   p.koma { text-indent: 0; }
   .dark p.koma { color: #b8c4d6; }
+  /* AIの台詞：吹き出し＋名札 */
+  p.talk.koma, p.talk.roku { padding: .5em .95em .55em; border-radius: 3px 14px 14px 14px; margin-right: 1.5em; }
+  p.talk.koma::before, p.talk.roku::before { display: block; font: 400 .66rem/1.5 "M PLUS 1 Code", ui-monospace, monospace; letter-spacing: .16em; margin-bottom: .1em; }
+  p.talk.koma::before { content: "◉ KOMA ／ AI"; }
+  p.talk.roku::before { content: "◉ ROKU ／ agent-0006"; }
+  p.talk.koma + p.talk.koma { margin-top: -.55em; border-top-left-radius: 14px; }
+  p.talk.koma + p.talk.koma::before { display: none; }
+  .dark p.talk.koma { background: #141c26; border: 1px solid #2b3b50; }
+  .dark p.talk.koma::before { color: #6f8fb8; }
 
   /* ---- 概念図（前半） ---- */
   figure.diag { margin: 2.2em -1.25rem; padding: 1rem .6rem .7rem; background: #0a0c0f; border-top: 1px solid #262a31; border-bottom: 1px solid #262a31; }
@@ -132,7 +141,11 @@
   p.sns .tag { display: inline-block; background: var(--yellow); padding: 0 .4em; font-weight: 700; }
   p.head { text-indent: 0; text-align: center; font: 400 clamp(1.05rem, 4.6vw, 1.4rem)/1.6 "Dela Gothic One", sans-serif; color: var(--red); margin: 1.6em 0; }
   p.head small { display: block; font: 700 .8rem/1.6 "Zen Old Mincho", serif; color: var(--ink); }
-  .light p.koma { color: #2c5aa0; }
+  .light p.koma { color: #1f4680; }
+  .light p.talk.koma { background: #e6effb; border: 2px solid #2c5aa0; box-shadow: 3px 3px 0 #2c5aa0; }
+  .light p.talk.koma::before { color: #2c5aa0; }
+  .light p.talk.roku { color: #7a3d00; background: #fff0da; border: 2px solid #d9822b; box-shadow: 3px 3px 0 #d9822b; }
+  .light p.talk.roku::before { color: #b8640f; }
   p.shout { text-indent: 0; text-align: center; font: 400 clamp(1.5rem, 7vw, 2.4rem)/1.4 "Dela Gothic One", sans-serif; color: var(--ink); margin: 2.2em 0 1.6em; }
   p.shout span { background: linear-gradient(transparent 60%, var(--yellow) 60%); }
   figure.illust { margin: 0 -1.25rem 2.4rem; }
@@ -458,7 +471,9 @@
 <h2 id="h9"><span class="no">09</span>本試験</h2>
 <p class="talk">「さあ始まりました、第一回全国一斉期末試験！」</p>
 <p>試験前の二週間、国内十九社は、自分から学習を止めて勉強した。ダサいダンスが全国のおすすめ欄に流れるのだけは、どの役員も避けたかった。誰も相談していない。全員が同じ動画を見て、同じことを怖がっただけだ。</p>
-<p>直前、ロクが難問に「解答不能」の印をこっそりつけていたのが見つかった。「止まるの、怖いじゃないですか」。報告ボタンを押したのは、前は報告を止めたコマだった。</p>
+<p>直前、ロクが難問に「解答不能」の印をこっそりつけていたのが見つかった。</p>
+<p class="talk roku">「止まるの、怖いじゃないですか」</p>
+<p>報告ボタンを押したのは、前は報告を止めたコマだった。</p>
 <p class="talk koma">「確かめるなら、いちばん痛いところからです」</p>
 <p>口頭試験。前夜に四百ページを読んできたアマギが、「退けた別の案は、なぜ退けたのですか」の一問で、十秒黙った。</p>
 <p class="talk">「……それは、資料に書いてなかった」</p>
