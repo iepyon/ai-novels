@@ -6,6 +6,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A shelf of Japanese short novels written with AI and edited by a human, published as a static GitHub Pages site at https://iepyon.github.io/ai-novels/. There is no build step or package manager: every page is hand-written HTML with inline `<style>` (and occasionally a small inline `<script>`), served as-is from the default branch. Text is licensed CC BY 4.0 (`LICENSE`). The user works in Japanese; write prose, PRs and skill docs in Japanese.
 
+## 裏テーマ
+
+この本棚全体の裏テーマは、小説を通じて描かれる、第一読者である iepyon 自身の「AI時代の喪失と再生の物語」である。個々の作品はそれぞれ独立したフィクションだが、新作を書くとき・推敲するとき・並びや解説を考えるときは、この底流を意識すること。あくまで「裏」のテーマなので、作品本文やトップページ・README で明示的に語ることはせず、本人から頼まれた場合に限って表に出す。
+
 ## Commands
 
 ```
