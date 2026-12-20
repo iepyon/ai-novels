@@ -55,7 +55,7 @@ ai-novels/
         ├── cover.svg               表紙の絵（独楽が回る）
         ├── agents-hard.svg         エージェントの仕様書（前半用、無表情・低彩度）
         └── agents.svg              エージェントのキャラクターシート（後半用、「おまかせください」のAIを流用）
-※ 画像はすべて index.html にインラインで埋め込み済み（img/ は元素材）
+※ 赤点のコマの画像は index.html にインラインで埋め込み済み（img/ は元素材）。ほかの作品は img/ のSVGを index.html から読み込んでいる
 ```
 
 新しい作品は、フォルダを1つ足して `index.html` を置き、トップの `index.html` と この README の一覧に1行足せば公開できます。
