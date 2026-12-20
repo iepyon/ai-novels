@@ -19,6 +19,7 @@ AIとの対話で生成し、人が編集した小説の置き場です。
 | おまかせください | 決断に疲れたエヌ氏がAIに人生を委ね、八年かけてすべてを最適化されていくSF短編。作者のポッドキャスト「Silicon Biotope」番外編1で発表したショートショートを描き直したもの。この話の不気味さとAIエージェント躍進の背景を読み解く解説つき。初出は [Spotify](https://open.spotify.com/episode/6urOSkwXJilWV7E0CKZFs3)。 | [ページを開く](https://iepyon.github.io/ai-novels/omakase-kudasai/) |
 | カンバンが帰ってくる日 | AIの時代に肩書きを失いかけたスクラムマスターが、いなくなった猫のカンバンが帰ってくるまでの半年を過ごす。全十章。動く挿絵つき。初出は [note](https://note.com/iepyon/n/ncf130ebd268a)。 | [ページを開く](https://iepyon.github.io/ai-novels/kanban-ga-kaettekuru-hi/) |
 | AI信教狂騒曲 ―インターネットは死んだ― | すべてをAIに任せる男の家に納豆四百キロが届き、やがて世界はネットを止める。全三部のドタバタSF。動く挿絵と、下敷きにした研究・報告を確かめた舞台設定メモつき。初出は [note](https://note.com/iepyon/n/n23a474f0101e)。 | [ページを開く](https://iepyon.github.io/ai-novels/ai-shinkyo-kyosokyoku/) |
+| 赤点のコマ ―AI開発期末試験法― | 次世代AIの開発を数万体のAIエージェントに任せ、週に一度の署名だけを担っていた評価担当者が、相棒AI「コマ」と「人間が理解できた分しか開発を進めてはいけない」法律を作ろうとする。前半はハードなディストピアSF、後半はドタバタコメディSF。全十章。 | [ページを開く](https://iepyon.github.io/ai-novels/akaten-no-koma/) |
 
 ## 構成
 
@@ -47,6 +48,14 @@ ai-novels/
     ├── index.html                  本編と舞台設定メモ
     ├── og.png
     └── img/*.svg                   動く挿絵（5枚）
+└── akaten-no-koma/
+    ├── index.html                  本編
+    ├── og.png
+    └── img/
+        ├── cover.svg               表紙の絵（独楽が回る）
+        ├── agents-hard.svg         エージェントの仕様書（前半用、無表情・低彩度）
+        └── agents.svg              エージェントのキャラクターシート（後半用、「おまかせください」のAIを流用）
+※ 画像はすべて index.html にインラインで埋め込み済み（img/ は元素材）
 ```
 
 新しい作品は、フォルダを1つ足して `index.html` を置き、トップの `index.html` と この README の一覧に1行足せば公開できます。
