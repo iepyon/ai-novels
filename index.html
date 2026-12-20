@@ -64,8 +64,9 @@
   .tags span { font:400 .72rem/1.5 "DotGothic16",monospace; padding:.1rem .55rem; border:1.5px solid var(--ink); border-radius:999px; color:var(--mute); }
   .tags span.g { background:var(--moon); color:#23211c; border-color:#23211c; }
 
-  .notice { max-width:60rem; margin:3.5rem auto 0; padding:1.1rem 1.3rem; border-radius:12px; background: light-dark(#ece4d4,#1d1f2b); border-left:5px solid var(--moon); font-size:.88rem; line-height:1.85; }
-  .notice .nt { margin:0 0 .3rem; font:400 .85rem/1.6 "DotGothic16",monospace; letter-spacing:.12em; color: light-dark(#9a6b00, var(--moon)); }
+  .notice { margin:0 0 3rem; padding:1.2rem 1.4rem 1.1rem; border-radius:12px; background: light-dark(#ece4d4,#1d1f2b); border-left:6px solid var(--ver); font-size:.86rem; line-height:1.85; }
+  .notice .fic { margin:0 0 .3rem; font:400 clamp(1.15rem,3.6vw,1.4rem)/1.5 "Dela Gothic One",sans-serif; color:var(--ver); }
+  .notice .fic2 { margin:0 0 .7rem; font-weight:700; font-size:.95rem; }
   .notice ul { margin:0; padding-left:1.2em; }
   .notice li { margin:.2em 0; }
   footer { max-width:calc(60rem + 2 * max(5vw,1.25rem)); margin:0 auto; padding:0 max(5vw,1.25rem) 3rem; font:400 .8rem/1.8 "DotGothic16",monospace; color:var(--mute); }
@@ -86,6 +87,15 @@
 
 <main>
   <div class="in">
+    <aside class="notice" aria-label="ご注意">
+      <p class="fic">この物語はフィクションです。</p>
+      <p class="fic2">登場する人物・団体・国・法律・事件などは、実在のものとは一切関係ありません。実在の人物や出来事の名前が出てくる場合も、描かれた内容は創作であり、事実ではありません。</p>
+      <ul>
+        <li>ここにある小説は、生成AI（Claude、Geminiなど）が書いた文章をもとに、人が選んで編集したものです。</li>
+        <li>作品に付けた解説や背景資料は事実を確かめて書いていますが、誤りが残っている可能性があります。</li>
+      </ul>
+    </aside>
+
     <h2>NEW ／ 最新作</h2>
     <a class="feature" href="akaten-no-koma/">
       <img src="akaten-no-koma/og.png" width="1200" height="630" alt="">
@@ -156,18 +166,10 @@
       </li>
     </ul>
 
-    <aside class="notice" aria-label="ご注意">
-      <p class="nt">ご注意</p>
-      <ul>
-        <li>ここにある小説は、生成AI（Claude、Geminiなど）が書いた文章をもとに、人が選んで編集したものです。</li>
-        <li>物語はフィクションです。実在の人物・作品・出来事が出てくることがありますが、描かれた内容は創作で、事実とは限りません。</li>
-        <li>作品に付けた解説は事実を確かめて書いていますが、誤りが残っている可能性があります。</li>
-      </ul>
-    </aside>
   </div>
 </main>
 <footer>
-  <p>作品はすべてフィクションです。本文は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a> で公開しています。</p>
+  <p>この物語はフィクションです。実在の人物・団体・事件などとは一切関係ありません。本文は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a> で公開しています。</p>
 </footer>
 </body>
 </html>
