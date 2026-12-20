@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/check_site.py:*)",
+      "Bash(node scripts/shoot.mjs:*)",
+      "Bash(node scripts/make_og.mjs:*)",
+      "Bash(node scripts/serve.mjs:*)",
+      "Bash(python3 -m http.server:*)"
+    ]
+  }
+}
