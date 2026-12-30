@@ -20,7 +20,7 @@ AIとの対話で生成し、人が編集した小説の置き場です。
 | カンバンが帰ってくる日 | AIの時代に肩書きを失いかけたスクラムマスターが、いなくなった猫のカンバンが帰ってくるまでの半年を過ごす。全十章。動く挿絵つき。初出は [note](https://note.com/iepyon/n/ncf130ebd268a)。 | [ページを開く](https://iepyon.github.io/ai-novels/kanban-ga-kaettekuru-hi/) |
 | AI信教狂騒曲 ―インターネットは死んだ― | すべてをAIに任せる男の家に納豆四百キロが届き、やがて世界はネットを止める。全三部のドタバタSF。動く挿絵と、下敷きにした研究・報告を確かめた舞台設定メモつき。初出は [note](https://note.com/iepyon/n/n23a474f0101e)。 | [ページを開く](https://iepyon.github.io/ai-novels/ai-shinkyo-kyosokyoku/) |
 | 赤点のコマ ―AI開発期末試験法― | 次世代AIの開発を数万体のAIエージェントに任せ、週に一度の署名だけを担っていた評価担当者が、相棒AI「コマ」と「人間が理解できた分しか開発を進めてはいけない」法律を作ろうとする。前半はハードなディストピアSF、後半はドタバタコメディSF。全十章。 | [ページを開く](https://iepyon.github.io/ai-novels/akaten-no-koma/) |
-| 俺たちの戦いはこれからだ | AIエージェントが世界を支配し、人間には承認の印を押す仕事しか残っていない。承認官レンが、半世紀前のブログ記事『AIエージェントの倒し方』を読んで奮起するSF短編。全四章。元の記事も全文収録。 | [ページを開く](https://iepyon.github.io/ai-novels/oretachi-no-tatakai-wa-korekara-da/) |
+| 俺たちの戦いはこれからだ | AIエージェントが世界を支配し、人間には承認の印を押す仕事しか残っていない。承認官レンが、半世紀前のブログ記事『AIエージェントの倒し方』を読んで奮起するSF短編。全四章。動く挿絵つき。元の記事も全文収録。 | [ページを開く](https://iepyon.github.io/ai-novels/oretachi-no-tatakai-wa-korekara-da/) |
 
 ## 構成
 
@@ -59,7 +59,9 @@ ai-novels/
 └── oretachi-no-tatakai-wa-korekara-da/
     ├── index.html                  本編と、作中の記事『AIエージェントの倒し方』全文
     ├── og.png
-    └── img/og-src.html             og.png の元素材
+    └── img/
+        ├── ch1.svg … ch4.svg       各章の動く挿絵（4枚、カゲロウは「おまかせください」のAIを流用）
+        └── og-src.html             og.png の元素材
 ※ 赤点のコマの画像は index.html にインラインで埋め込み済み（img/ は元素材）。ほかの作品は img/ のSVGを index.html から読み込んでいる
 ```
 
